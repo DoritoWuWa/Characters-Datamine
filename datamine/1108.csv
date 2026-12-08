@@ -1,0 +1,25 @@
+ID,Skill Name,Property,Type,DMG,Resonance Energy,Concerto Energy,Off-Tune,SpecialEnergy1,SpecialEnergy2,SpecialEnergy3,SpecialEnergy4,SpecialEnergy5,Comments
+1,Basic Attack - Present Self Stage 1 DMG,ATK,Basic Attack,75.44,1.28,2.44,0.4336,0.0,0.0,0.0,0.0,0.0,
+2,Basic Attack - Present Self Stage 2 DMG,ATK,Basic Attack,90.25,1.53,2.92,0.5188,0.0,0.0,0.0,0.0,0.0,
+3,Basic Attack - Present Self Stage 3 DMG,ATK,Basic Attack,122.97,2.12,3.99,0.707,0.0,0.0,0.0,0.0,0.0,
+4,Heavy Attack - Frost Splinter: Present Self DMG,ATK,Resonance Liberation,317.23,5.23,9.99,1.7728,0.0,0.0,0.0,0.0,0.0,
+5,Mid-air Attack - Present Self DMG,ATK,Basic Attack,128.18,2.17,4.15,0.7368,0.0,0.0,0.0,0.0,0.0,
+6,Dodge Counter - Present Self DMG,ATK,Basic Attack,173.75,2.94,5.62,0.9988,0.0,0.0,0.0,0.0,0.0,
+7,Basic Attack - Foreclaimed Self Stage 1 DMG,ATK,Resonance Liberation,49.27,0.84,1.6,0.2832,0.0,10.0,0.0,0.0,0.0,
+8,Basic Attack - Foreclaimed Self Stage 2 DMG,ATK,Resonance Liberation,80.04,1.36,2.6,0.46,0.0,15.0,0.0,0.0,0.0,
+9,Basic Attack - Foreclaimed Self Stage 3 DMG,ATK,Resonance Liberation,167.72,2.86,5.45,0.964,0.0,32.0,0.0,0.0,0.0,
+10,Basic Attack - Foreclaimed Self Stage 4 DMG,ATK,Resonance Liberation,149.65,2.55,4.85,0.86,0.0,30.0,0.0,0.0,0.0,
+11,Basic Attack - Foreclaimed Self Stage 5 DMG,ATK,Resonance Liberation,121.64,2.06,3.94,0.6993,0.0,24.0,0.0,0.0,0.0,
+12,Heavy Attack - Foreclaimed Self DMG,ATK,Resonance Liberation,107.16,1.81,3.47,0.616,0.0,21.0,0.0,0.0,0.0,
+13,Heavy Attack - Bitterfrost: Foreclaimed Self DMG,ATK,Resonance Liberation,616.33,8.0,10.0,8.4,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+14,Mid-air Attack - Foreclaimed Self Stage 1 DMG,ATK,Resonance Liberation,96.09,1.63,3.13,0.5523,0.0,19.0,0.0,0.0,0.0,
+15,Mid-air Attack - Foreclaimed Self Stage 2 DMG,ATK,Resonance Liberation,104.36,1.8,3.4,0.6,0.0,20.0,0.0,0.0,0.0,
+16,Mid-air Plunging Attack - Foreclaimed Self DMG,ATK,Resonance Liberation,111.6,1.89,3.61,0.6416,0.0,22.0,0.0,0.0,0.0,
+17,Dodge Counter - Foreclaimed Self DMG,ATK,Resonance Liberation,163.54,2.78,5.3,0.94,0.0,32.0,0.0,0.0,0.0,
+18,Resonance Skill - Present Self DMG,ATK,Resonance Skill,195.98,3.34,6.37,1.1264,0.0,0.0,0.0,0.0,0.0,
+19,Frostblight: Jade Cleave DMG,ATK,Resonance Skill,264.04,10.0,3.0,0.5312,0.0,0.0,0.0,0.0,0.0,
+20,Frostblight: Petalfall DMG,ATK,Resonance Skill,320.1,10.3,3.65,0.644,0.0,0.0,0.0,0.0,0.0,
+21,Foreclaiming: Inward Vision DMG,ATK,Resonance Liberation,397.62,0.0,20.0,8.4,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 20
+22,Foreclaiming: Blade Liberation Base DMG,ATK,Resonance Liberation,994.05,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+23,Frostedge DMG,ATK,Resonance Liberation,156.15,10.0,10.0,0.8976,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+24,Basic Attack - Iai DMG,ATK,Resonance Liberation,473.06,1.88,3.59,0.6347,0.0,0.0,0.0,0.0,0.0,

@@ -1,0 +1,21 @@
+ID,Skill Name,Property,Type,DMG,Resonance Energy,Concerto Energy,Off-Tune,SpecialEnergy1,SpecialEnergy2,SpecialEnergy3,SpecialEnergy4,SpecialEnergy5,Comments
+1,Stage 1 DMG,ATK,Basic Attack,66.47,1.24,2.48,0.396,0.0,0.0,0.0,0.0,0.0,
+2,Stage 2 DMG,ATK,Basic Attack,97.49,1.84,3.65,0.581,0.0,0.0,0.0,0.0,0.0,
+3,Stage 3 DMG,ATK,Basic Attack,106.49,2.0,3.99,0.6349,0.0,0.0,0.0,0.0,0.0,
+4,Stage 4 DMG,ATK,Basic Attack,157.72,2.95,5.89,0.94,0.0,0.0,0.0,0.0,0.0,
+5,Heavy Attack DMG,ATK,Heavy Attack,238.6,4.0,8.0,1.28,0.0,0.0,0.0,0.0,0.0,
+6,Mid-air Attack DMG,ATK,Basic Attack,123.28,0.54,1.0,0.496,0.0,0.0,0.0,0.0,0.0,
+7,Dodge Counter DMG,ATK,Basic Attack,146.78,2.78,5.49,0.8749,0.0,0.0,0.0,0.0,0.0,
+8,Trailing Lights of Eons DMG,ATK,Resonance Skill,155.68,2.21,4.38,0.696,0.0,0.0,0.0,0.0,0.0,
+9,Overflowing Radiance DMG,ATK,Resonance Skill,197.29,1.29,4.0,0.3974,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 4
+10,Purge of Light DMG,ATK,Resonance Liberation,1666.03,0.0,20.0,8.4,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 20
+11,Loong's Halo DMG,ATK,Intro Skill,159.05,10.0,10.0,0.8,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+12,Incarnation - Basic Attack 1 DMG,ATK,Resonance Skill,88.62,1.24,1.24,0.396,0.0,0.0,0.0,0.0,0.0,
+13,Incarnation - Basic Attack 2 DMG,ATK,Resonance Skill,129.95,1.83,1.83,0.5809,0.0,0.0,0.0,0.0,0.0,
+14,Incarnation - Basic Attack 3 DMG,ATK,Resonance Skill,165.74,2.32,2.32,0.7409,0.0,0.0,0.0,0.0,0.0,
+15,Incarnation - Basic Attack 4 DMG,ATK,Resonance Skill,186.69,2.67,2.67,0.8348,0.0,0.0,0.0,0.0,0.0,
+16,Crescent Divinity DMG,ATK,Resonance Skill,503.8,3.19,8.0,1.0138,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 8
+17,Incarnation - Heavy Attack DMG,ATK,Basic Attack,159.06,2.0,2.0,0.64,0.0,0.0,0.0,0.0,0.0,
+18,Illuminous Epiphany: Solar Flare DMG,ATK,Resonance Skill,119.34,1.98,0.0,1.44,0.0,0.0,0.0,0.0,0.0,
+19,Incarnation - Dodge Counter DMG,ATK,Basic Attack,219.44,0.0,3.08,0.981,0.0,0.0,0.0,0.0,0.0,
+20,Illuminous Epiphany: Stella Glamor DMG,ATK,Resonance Skill,347.92,5.67,0.0,4.2002,0.0,0.0,0.0,0.0,0.0,

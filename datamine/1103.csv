@@ -1,0 +1,11 @@
+ID,Skill Name,Property,Type,DMG,Resonance Energy,Concerto Energy,Off-Tune,SpecialEnergy1,SpecialEnergy2,SpecialEnergy3,SpecialEnergy4,SpecialEnergy5,Comments
+1,Stage 1 DMG,ATK,Basic Attack,65.48,1.02,3.85,1.02,0.0,0.0,0.0,0.0,0.0,
+2,Stage 2 DMG,ATK,Basic Attack,78.57,1.23,4.63,1.24,0.0,0.0,0.0,0.0,0.0,
+3,Stage 3 DMG,ATK,Basic Attack,91.7,1.4,5.39,1.4406,0.0,0.0,0.0,0.0,0.0,
+4,Stage 4 DMG,ATK,Basic Attack,78.57,1.23,4.63,1.24,0.0,0.0,0.0,0.0,0.0,
+5,Mid-air Attack DMG,ATK,Basic Attack,78.89,0.41,1.0,1.24,0.0,0.0,0.0,0.0,0.0,
+6,Heavy Attack DMG,ATK,Heavy Attack,48.86,0.6,2.4,0.5808,0.0,0.0,0.0,0.0,0.0,
+7,Dodge Counter DMG,ATK,Basic Attack,178.65,2.8,6.03,1.608,0.0,0.0,0.0,0.0,0.0,
+8,Emergency Plan DMG,HP,Resonance Skill,15.94,7.0,10.0,1.8,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+9,Remnant Entities Damage,HP,Resonance Liberation,4.07,0.0,20.0,0.0,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 20
+10,Overflowing Frost DMG,ATK,Intro Skill,79.53,8.0,10.0,3.26,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10

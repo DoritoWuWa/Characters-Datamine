@@ -1,0 +1,22 @@
+ID,Skill Name,Property,Type,DMG,Resonance Energy,Concerto Energy,Off-Tune,SpecialEnergy1,SpecialEnergy2,SpecialEnergy3,SpecialEnergy4,SpecialEnergy5,Comments
+1,Basic Attack - Stagecraft Form Stage 1 DMG,ATK,Basic Attack,32.69,0.69,1.37,0.2192,4.0,0.0,0.0,0.0,0.0,
+2,Basic Attack - Stagecraft Form Stage 2 DMG,ATK,Basic Attack,60.36,1.28,2.54,0.4048,8.0,0.0,0.0,0.0,0.0,
+3,Basic Attack - Stagecraft Form Stage 3 DMG,ATK,Basic Attack,76.47,1.62,3.21,0.513,9.0,0.0,0.0,0.0,0.0,
+4,Basic Attack - Stagecraft Form Stage 4 DMG,ATK,Basic Attack,128.0,0.69,5.37,0.8584,30.0,0.0,0.0,0.0,0.0,
+5,Heavy Attack - Stagecraft Form DMG,ATK,Heavy Attack,161.52,3.4,6.78,1.0832,20.0,0.0,0.0,0.0,0.0,
+6,Mid-air Attack - Stagecraft Form DMG,ATK,Basic Attack,73.97,1.55,3.1,0.496,10.0,0.0,0.0,0.0,0.0,
+7,Dodge Counter - Stagecraft Form DMG,ATK,Basic Attack,148.05,3.12,6.21,0.513,18.0,0.0,0.0,0.0,0.0,
+8,Basic Attack - Breakdown Form Stage 1 DMG,ATK,Basic Attack,36.51,0.77,1.53,0.2448,0.0,0.0,3.0,0.0,0.0,
+9,Basic Attack - Breakdown Form Stage 2 DMG,ATK,Basic Attack,93.79,1.99,3.94,0.6292,0.0,0.0,12.0,0.0,0.0,
+10,Basic Attack - Breakdown Form Stage 3 DMG,ATK,Basic Attack,62.39,1.31,2.62,0.4184,0.0,0.0,6.0,0.0,0.0,
+11,Basic Attack - Breakdown Form Stage 4 DMG,ATK,Basic Attack,118.46,2.49,4.97,0.7945,0.0,0.0,11.0,0.0,0.0,
+12,Heavy Attack - Breakdown Form DMG,ATK,Heavy Attack,137.06,2.88,5.75,0.9192,0.0,0.0,13.0,0.0,0.0,
+13,Mid-air Heavy Attack - Breakdown Form DMG,ATK,Heavy Attack,73.97,1.24,2.48,0.3968,-15.0,0.0,9.0,0.0,0.0,
+14,Dodge Counter - Breakdown Form DMG,ATK,Basic Attack,108.08,2.27,4.53,0.2448,0.0,0.0,10.0,0.0,0.0,
+15,Phantom Bubble - Stagecraft Form DMG,ATK,Resonance Skill,104.51,0.22,24.4,0.7008,0.0,0.0,0.0,0.0,0.0,
+16,Beckon - Breakdown Form DMG,ATK,Resonance Skill,103.7,2.21,4.36,0.6956,0.0,0.0,13.0,0.0,0.0,
+17,Banish - Breakdown Form Stage 1 DMG,ATK,Resonance Liberation,104.04,2.19,4.38,0.6978,0.0,0.0,0.0,0.0,0.0,
+18,Final Act - Stagecraft Form DMG,ATK,Resonance Liberation,397.62,0.0,20.0,4.8,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 20
+19,Final Act - Breakdown Form DMG,ATK,Resonance Liberation,795.24,30.0,20.0,5.2528,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 20
+20,It's Been A While! DMG,ATK,Intro Skill,104.62,10.0,10.0,0.7016,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+21,Knock Knock DMG,ATK,Intro Skill,155.22,10.02,10.0,1.041,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10

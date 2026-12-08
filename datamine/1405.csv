@@ -1,0 +1,21 @@
+ID,Skill Name,Property,Type,DMG,Resonance Energy,Concerto Energy,Off-Tune,SpecialEnergy1,SpecialEnergy2,SpecialEnergy3,SpecialEnergy4,SpecialEnergy5,Comments
+1,Stage 1 DMG,ATK,Basic Attack,69.46,1.02,3.28,0.328,6.0,0.0,0.0,0.0,0.0,
+2,Stage 2 DMG,ATK,Basic Attack,133.18,1.97,6.3,0.632,10.0,0.0,0.0,0.0,0.0,
+3,Stage 3 DMG,ATK,Basic Attack,167.0,2.48,7.92,0.792,12.0,0.0,0.0,0.0,0.0,
+4,Stage 4 DMG,ATK,Basic Attack,113.4,1.68,5.37,0.536,12.0,0.0,0.0,0.0,0.0,
+5,Heavy Attack DMG,ATK,Heavy Attack,126.07,1.87,5.96,0.6,9.0,0.0,0.0,0.0,0.0,
+6,Mid-air Attack DMG,ATK,Basic Attack,123.27,0.52,1.0,0.496,6.0,0.0,0.0,0.0,0.0,
+7,Dodge Counter DMG,ATK,Basic Attack,244.95,3.1,6.68,1.3143,17.0,0.0,0.0,0.0,0.0,
+8,Chi Counter Damage,ATK,Resonance Skill,334.6,4.0,14.0,0.52,15.0,0.0,0.0,0.0,0.0,Extra Concerto: 14
+9,Chi Parry Damage,ATK,Resonance Skill,258.73,4.0,14.0,1.224,15.0,0.0,0.0,0.0,0.0,Extra Concerto: 14
+10,Calming Air DMG,,Resonance Skill,0,0,8.0,0,0,0,0,0,0,Extra Concerto: 8
+11,Resonance Liberation Continuous Damage,ATK,Resonance Liberation,29.83,0.0,0.0,0.32,0.0,0.0,0.0,0.0,0.0,
+12,Resonance Liberation Explosion Damage,ATK,Resonance Liberation,636.2,0.0,0.0,4.8,0.0,0.0,0.0,0.0,0.0,
+13,Purification Force Field DMG,,Resonance Liberation,0,0,20.0,0,0,0,0,0,0,Extra Concerto: 20
+14,Essence of Tao DMG,ATK,Intro Skill,169.0,10.0,10.0,0.9601,40.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+15,Pushing Punch Damage,ATK,Heavy Attack,248.52,8.0,10.0,0.528,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+16,Zhoutian Progress Continuous Damage,ATK,Heavy Attack,24.86,0.3,0.0,0.2,0.0,0.0,0.0,0.0,0.0,
+17,Minor Zhoutian Shock Damage,ATK,Heavy Attack,139.17,2.0,0.0,0.392,0.0,0.0,0.0,0.0,0.0,
+18,Major Zhoutian: Inner Shock Damage,ATK,Heavy Attack,377.74,8.0,0.0,0.512,0.0,0.0,0.0,0.0,0.0,
+19,Major Zhoutian: Outer Shock Damage,ATK,Heavy Attack,516.91,15.61,0.0,0.736,0.0,0.0,0.0,0.0,0.0,
+20,Yielding Pull Damage,ATK,Heavy Attack,218.7,3.0,7.0,0.72,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 7

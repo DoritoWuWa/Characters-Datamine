@@ -1,0 +1,14 @@
+ID,Skill Name,Property,Type,DMG,Resonance Energy,Concerto Energy,Off-Tune,SpecialEnergy1,SpecialEnergy2,SpecialEnergy3,SpecialEnergy4,SpecialEnergy5,Comments
+1,Stage 1 DMG,ATK,Basic Attack,44.73,0.75,2.4,0.24,0.0,0.0,0.0,0.0,0.0,
+2,Stage 2 DMG,ATK,Basic Attack,59.64,1.0,3.2,0.32,0.0,0.0,0.0,0.0,0.0,
+3,Stage 3 DMG,ATK,Basic Attack,93.62,1.56,5.02,0.504,0.0,0.0,0.0,0.0,0.0,
+4,Stage 4 DMG,ATK,Basic Attack,197.86,3.32,10.6,1.064,0.0,0.0,0.0,0.0,0.0,
+5,Heavy Attack DMG,ATK,Heavy Attack,59.64,0.99,3.18,0.3201,0.0,0.0,0.0,0.0,0.0,
+6,Mid-air Attack DMG,ATK,Basic Attack,92.44,0.51,1.0,0.496,0.0,0.0,0.0,0.0,0.0,
+7,Zephyr Song Damage,ATK,Heavy Attack,106.61,1.78,5.72,0.576,0.0,0.0,0.0,0.0,0.0,
+8,Dodge Counter DMG,ATK,Heavy Attack,174.14,2.72,3.96,0.4,0.0,0.0,0.0,0.0,0.0,
+9,Zephyr Domain DMG,ATK,Resonance Skill,345.31,11.82,15.0,0.5898,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 15
+10,Wind Spirals DMG,ATK,Resonance Liberation,931.66,0.0,20.0,6.144,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 20
+11,Cerulean Song DMG,ATK,Intro Skill,159.04,10.0,10.0,0.72,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+12,Stormy Strike Damage,ATK,Heavy Attack,76.04,1.26,4.08,0.408,0.0,0.0,0.0,0.0,0.0,
+13,Feather Release Damage,ATK,Basic Attack,362.27,6.04,43.0,1.9443,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 30

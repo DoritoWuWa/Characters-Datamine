@@ -1,0 +1,20 @@
+ID,Skill Name,Property,Type,DMG,Resonance Energy,Concerto Energy,Off-Tune,SpecialEnergy1,SpecialEnergy2,SpecialEnergy3,SpecialEnergy4,SpecialEnergy5,Comments
+1,Basic Attack Stage 1 DMG,ATK,Basic Attack,59.29,1.07,1.71,0.3408,0.0,0.0,0.0,0.0,0.0,
+2,Basic Attack Stage 2 DMG,ATK,Basic Attack,67.23,1.22,1.94,0.3865,0.0,0.0,0.0,0.0,0.0,
+3,Basic Attack Stage 3 - Unremarkable DMG,ATK,Basic Attack,159.55,3.59,5.74,1.1464,0.0,0.0,0.0,0.0,0.0,
+4,Basic Attack Stage 3 - Commendable DMG,ATK,Basic Attack,235.27,4.23,6.77,1.3524,0.0,0.0,0.0,0.0,0.0,
+5,Mid-air Attack DMG,ATK,Basic Attack,86.29,1.55,3.66,0.496,0.0,0.0,0.0,0.0,0.0,
+6,Dodge Counter DMG,ATK,Basic Attack,150.73,2.71,6.4,0.8665,0.0,0.0,0.0,0.0,0.0,
+7,Phantom Frame DMG,ATK,Resonance Skill,39.78,1.26,2.07,0.4002,0.0,0.0,0.0,0.0,0.0,
+8,Compensate DMG,ATK,Resonance Skill,249.07,9.31,3.08,0.4176,0.0,0.0,0.0,0.0,0.0,
+9,Spotlight DMG,ATK,Resonance Skill,548.98,27.9,6.8,0.9205,0.0,0.0,0.0,0.0,0.0,
+10,Clear As Day DMG,ATK,Basic Attack,142.74,0.0,20.0,3.84,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 20
+11,Basic Attack - Tracing Forms Stage 1 DMG,ATK,Basic Attack,76.59,1.08,2.07,0.3425,0.0,0.0,0.0,0.0,0.0,
+12,Basic Attack - Tracing Forms Stage 2 DMG,ATK,Basic Attack,149.42,2.1,4.02,0.668,0.0,0.0,0.0,0.0,0.0,
+13,Basic Attack - Tracing Forms Stage 3 DMG,ATK,Basic Attack,416.96,5.84,11.2,1.864,0.0,0.0,0.0,0.0,0.0,
+14,Letting It Go DMG,ATK,Basic Attack,848.07,3.36,7.88,3.6514,0.0,0.0,0.0,0.0,0.0,
+15,Mid-air Attack - Reminiscence DMG,ATK,Basic Attack,110.94,1.55,3.66,0.496,0.0,0.0,0.0,0.0,0.0,
+16,Dodge Counter - Reminiscence DMG,ATK,Basic Attack,256.77,3.6,8.47,1.148,0.0,0.0,0.0,0.0,0.0,
+17,Clip It DMG,ATK,Intro Skill,97.42,11.75,14.13,0.56,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+18,Clip It: Hard Cut DMG,ATK,Intro Skill,149.41,12.09,14.93,0.668,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+19,Oblivion DMG,ATK,Basic Attack,285.48,0.0,0.0,0.96,0.0,0.0,0.0,0.0,0.0,

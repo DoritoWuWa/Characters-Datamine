@@ -1,0 +1,17 @@
+ID,Skill Name,Property,Type,DMG,Resonance Energy,Concerto Energy,Off-Tune,SpecialEnergy1,SpecialEnergy2,SpecialEnergy3,SpecialEnergy4,SpecialEnergy5,Comments
+1,Stage 2 DMG,ATK,Basic Attack,163.04,2.51,8.0,0.8,0.0,0.0,0.0,0.0,0.0,
+2,Stage 3 DMG,ATK,Basic Attack,132.08,2.04,6.48,0.648,0.0,0.0,0.0,0.0,0.0,
+3,Stage 4 DMG,ATK,Basic Attack,244.56,3.76,12.0,1.2,0.0,0.0,0.0,0.0,0.0,
+4,Heavy Attack DMG,ATK,Heavy Attack,107.6,1.65,5.28,0.528,0.0,0.0,0.0,0.0,0.0,
+5,Aimed Shot DMG,ATK,Heavy Attack,32.61,0.5,1.6,0.0,0.0,0.0,0.0,0.0,0.0,
+6,Fully Charged Aimed Shot DMG,ATK,Heavy Attack,73.37,1.13,3.6,0.0,0.0,0.0,0.0,0.0,0.0,
+7,Mid-air Attack Stage 1 DMG,ATK,Basic Attack,110.86,1.7,5.44,0.544,0.0,0.0,0.0,0.0,0.0,
+8,Mid-air Attack Stage 2 DMG,ATK,Basic Attack,97.84,1.52,4.8,0.48,0.0,0.0,0.0,0.0,0.0,
+9,Dodge Counter DMG,ATK,Basic Attack,228.68,2.04,6.48,0.648,0.0,0.0,0.0,0.0,0.0,
+10,Stage 1 DMG,ATK,Basic Attack,57.06,0.88,2.8,0.28,0.0,0.0,0.0,0.0,0.0,
+11,Harmonic Allegro DMG,ATK,Resonance Skill,161.56,9.6,15.0,0.5,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 15
+12,Improvised Symphonic Poem Skill DMG,ATK,Resonance Liberation,1100.42,0.0,0.0,4.8,0.0,0.0,0.0,0.0,0.0,
+13,Singer's Triple Cadenza DMG,,Resonance Liberation,0,0,20.0,0,0,0,0,0,0,Extra Concerto: 20
+14,Symphonic Poem: Tonic DMG,ATK,Resonance Liberation,122.4,0.0,0.0,4.364,0.0,0.0,0.0,0.0,0.0,
+15,Roaming with the Wind DMG,ATK,Intro Skill,189.11,10.0,10.0,0.928,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+16,Quadruple Downbeat DMG,ATK,Heavy Attack,628.13,14.97,25.0,0.936,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 25

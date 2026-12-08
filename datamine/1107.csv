@@ -1,0 +1,16 @@
+ID,Skill Name,Property,Type,DMG,Resonance Energy,Concerto Energy,Off-Tune,SpecialEnergy1,SpecialEnergy2,SpecialEnergy3,SpecialEnergy4,SpecialEnergy5,Comments
+1,Necessary Measures Stage 1 DMG,ATK,Basic Attack,65.91,0.98,1.95,0.312,0.0,0.0,0.0,0.0,0.0,
+2,Necessary Measures Stage 2 DMG,ATK,Basic Attack,133.51,1.98,3.96,0.632,0.0,0.0,0.0,0.0,0.0,
+3,Necessary Measures Stage 3 DMG,ATK,Basic Attack,233.25,3.47,6.9,1.104,0.0,0.0,0.0,0.0,0.0,
+4,Heavy Attack DMG,ATK,Heavy Attack,152.12,2.26,4.52,0.72,0.0,0.0,0.0,0.0,0.0,
+5,Containment Tactics DMG,ATK,Heavy Attack,228.18,2.26,15.0,0.72,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 15
+6,Mid-air Attack DMG,ATK,Basic Attack,104.78,3.0,6.0,0.96,0.0,0.0,0.0,0.0,0.0,
+7,Customary Greetings DMG,ATK,Basic Attack,239.98,2.11,4.2,0.672,0.0,0.0,0.0,0.0,0.0,
+8,Dodge Counter DMG,ATK,Basic Attack,241.32,3.58,7.15,1.1425,0.0,0.0,0.0,0.0,0.0,
+9,Art of Violence DMG,ATK,Resonance Skill,288.22,2.0,5.0,0.6136,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 5
+10,Chromatic Splendor DMG,ATK,Resonance Skill,563.64,3.0,5.0,1.2,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 5
+11,Era of New Wave DMG,ATK,Resonance Skill,402.71,0.0,20.0,3.36,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 20
+12,Death Knell DMG,ATK,Resonance Skill,241.64,5.0,7.0,0.96,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 7
+13,Fatal Finale DMG,ATK,Resonance Skill,644.33,0.0,10.0,5.04,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+14,Wintertime Aria DMG,ATK,Intro Skill,298.23,10.0,10.0,0.9335,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+15,Imminent Oblivion DMG,ATK,Resonance Skill,835.36,17.0,15.0,9.7361,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 15

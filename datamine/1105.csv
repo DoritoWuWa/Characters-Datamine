@@ -1,0 +1,15 @@
+ID,Skill Name,Property,Type,DMG,Resonance Energy,Concerto Energy,Off-Tune,SpecialEnergy1,SpecialEnergy2,SpecialEnergy3,SpecialEnergy4,SpecialEnergy5,Comments
+1,Stage 1 DMG,ATK,Basic Attack,83.52,1.5,4.8,0.48,1000.0,0.0,0.0,0.0,0.0,
+2,Stage 2 DMG,ATK,Basic Attack,102.75,1.85,5.95,0.5905,1500.0,0.0,0.0,0.0,0.0,
+3,Stage 3 DMG,ATK,Basic Attack,133.61,2.4,7.68,0.768,2500.0,0.0,0.0,0.0,0.0,
+4,HA DMG,ATK,Heavy Attack,112.72,1.67,5.34,0.5336,1500.0,0.0,0.0,0.0,0.0,
+5,Mid-air Attack DMG,ATK,Basic Attack,229.53,3.4,10.91,1.0865,2500.0,0.0,0.0,0.0,0.0,
+6,Dodge Counter DMG,ATK,Basic Attack,145.35,2.15,0.0,0.688,1500.0,0.0,0.0,0.0,0.0,
+7,Press DMG,ATK,Resonance Skill,295.26,7.92,8.0,0.4737,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 8
+8,Hold DMG,ATK,Resonance Skill,295.26,7.92,8.0,0.4737,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 8
+9,Mid-air Press DMG,ATK,Resonance Skill,295.26,7.92,8.0,0.4737,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 8
+10,Inklit Spirit DMG,ATK,Basic Attack,65.21,0.0,20.0,0.4572,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 20
+11,DMG,ATK,Intro Skill,258.48,10.02,10.0,1.0401,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+12,HA - Conjuration DMG,ATK,Heavy Attack,249.03,2.1,6.69,0.6681,0.0,0.0,0.0,0.0,0.0,
+13,Stroke of Genius DMG,ATK,Basic Attack,298.22,7.0,13.0,0.7736,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 13
+14,Creation's Zenith DMG,ATK,Basic Attack,357.87,7.02,13.0,1.0401,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 13

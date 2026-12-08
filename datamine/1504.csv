@@ -1,0 +1,19 @@
+ID,Skill Name,Property,Type,DMG,Resonance Energy,Concerto Energy,Off-Tune,SpecialEnergy1,SpecialEnergy2,SpecialEnergy3,SpecialEnergy4,SpecialEnergy5,Comments
+1,Red Light: Basic Attack 1 DMG,ATK,Basic Attack,90.66,1.2,2.4,0.384,0.0,15.0,0.0,0.0,0.0,
+2,Red Light: Basic Attack 2 DMG,ATK,Basic Attack,215.36,2.88,5.7,0.912,0.0,30.0,0.0,0.0,0.0,
+3,Red Light: Basic Attack 3 DMG,ATK,Basic Attack,215.32,2.86,5.7,0.912,0.0,40.0,0.0,0.0,0.0,
+4,Red Light: Heavy Attack DMG,ATK,Basic Attack,132.22,1.76,3.5,0.56,0.0,20.0,0.0,0.0,0.0,
+5,Red Light: Plunging Attack DMG,ATK,Basic Attack,113.33,1.5,3.0,0.48,0.0,20.0,0.0,0.0,0.0,
+6,Red Light: Dodge Counter DMG,ATK,Basic Attack,334.6,2.88,5.7,0.912,0.0,50.0,0.0,0.0,0.0,
+7,Pounce DMG,ATK,Resonance Skill,181.32,2.4,4.8,0.768,0.0,0.0,0.0,0.0,0.0,
+8,Rebound DMG,ATK,Resonance Skill,173.76,2.3,4.6,0.736,0.0,0.0,0.0,0.0,0.0,
+9,Squeakie Express DMG,ATK,Resonance Liberation,954.29,0.0,20.0,14.4,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 20
+10,Special Delivery DMG,ATK,Intro Skill,168.99,10.02,10.0,0.8001,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+11,Glare DMG,ATK,Basic Attack,81.52,1.0,2.0,0.32,15.0,0.0,0.0,0.0,0.0,
+12,Red Spotlight: Basic Attack 1 DMG,ATK,Basic Attack,120.25,1.2,2.4,0.384,0.0,18.0,0.0,0.0,0.0,
+13,Red Spotlight: Basic Attack 2 DMG,ATK,Basic Attack,276.67,2.88,5.7,0.912,0.0,39.0,0.0,0.0,0.0,
+14,Red Spotlight: Basic Attack 3 DMG,ATK,Basic Attack,312.42,2.86,5.7,0.912,0.0,50.0,0.0,0.0,0.0,
+15,Red Spotlight: Heavy Attack DMG,ATK,Basic Attack,176.36,1.76,3.5,0.56,0.0,28.0,0.0,0.0,0.0,
+16,Energized Pounce DMG,ATK,Basic Attack,366.62,3.2,14.56,1.024,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 12
+17,Energized Rebound DMG,ATK,Basic Attack,251.7,2.3,13.84,0.736,10.0,0.0,0.0,0.0,0.0,Extra Concerto: 12
+18,Single Laser Beam DMG,ATK,Basic Attack,74.56,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,

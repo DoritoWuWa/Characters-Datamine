@@ -1,0 +1,20 @@
+ID,Skill Name,Property,Type,DMG,Resonance Energy,Concerto Energy,Off-Tune,SpecialEnergy1,SpecialEnergy2,SpecialEnergy3,SpecialEnergy4,SpecialEnergy5,Comments
+1,Stage 1 DMG,ATK,Basic Attack,37.86,0.95,3.04,0.76,0.0,0.0,0.0,0.0,0.0,
+2,Stage 2 DMG,ATK,Basic Attack,51.16,1.28,4.11,1.02,0.0,0.0,0.0,0.0,0.0,
+3,Stage 3 DMG,ATK,Basic Attack,51.16,1.28,4.1,1.02,0.0,0.0,0.0,0.0,0.0,
+4,Stage 4 DMG,ATK,Basic Attack,67.32,1.69,5.41,1.36,0.0,0.0,0.0,0.0,0.0,
+5,Stage 5 DMG,ATK,Basic Attack,71.62,1.8,5.76,1.44,0.0,0.0,0.0,0.0,0.0,
+6,Heavy Attack DMG,ATK,Heavy Attack,99.41,2.5,8.0,2.0,0.0,0.0,0.0,0.0,0.0,
+7,Mid-air Attack Stage 1 DMG,ATK,Basic Attack,56.37,1.41,4.53,1.134,0.0,0.0,0.0,0.0,0.0,
+8,Mid-air Attack Stage 2 DMG,ATK,Basic Attack,53.19,1.33,4.28,1.07,0.0,0.0,0.0,0.0,0.0,
+9,Mid-air Attack Stage 3 DMG,ATK,Basic Attack,76.26,1.89,6.12,1.5342,0.0,0.0,0.0,0.0,0.0,
+10,Mid-air Heavy Attack DMG,ATK,Heavy Attack,61.64,0.51,1.0,1.24,0.0,0.0,0.0,0.0,0.0,
+11,Dodge Counter DMG,ATK,Basic Attack,129.23,3.25,5.6,1.4,0.0,0.0,0.0,0.0,0.0,
+12,Botany Experiment DMG,ATK,Resonance Skill,178.95,15.0,30.0,2.66,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 30
+13,Arboreal Flourish DMG,ATK,Resonance Liberation,198.81,0.0,20.0,0.0,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 20
+14,Coordinated Attack DMG,ATK,Resonance Liberation,9.95,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+15,Verdant Growth DMG,ATK,Intro Skill,99.41,10.0,10.0,1.123,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+16,Heavy Attack: Starflower Blooms Damage,ATK,Heavy Attack,162.37,2.91,4.66,1.46,0.0,0.0,0.0,0.0,0.0,
+17,Mid-air Attack: Starflower Blooms Stage 1 DMG,ATK,Basic Attack,67.64,1.41,4.53,1.134,0.0,0.0,0.0,0.0,0.0,
+18,Mid-air Attack: Starflower Blooms Stage 2 DMG,ATK,Basic Attack,63.82,1.33,4.28,1.07,0.0,0.0,0.0,0.0,0.0,
+19,Mid-air Attack: Starflower Blooms Stage 3 DMG,ATK,Basic Attack,91.5,1.89,6.12,1.5342,0.0,0.0,0.0,0.0,0.0,

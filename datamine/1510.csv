@@ -1,0 +1,23 @@
+ID,Skill Name,Property,Type,DMG,Resonance Energy,Concerto Energy,Off-Tune,SpecialEnergy1,SpecialEnergy2,SpecialEnergy3,SpecialEnergy4,SpecialEnergy5,Comments
+1,Basic Attack Stage 1 DMG,ATK,Basic Attack,81.12,1.2,2.4,0.384,1200.0,0.0,0.0,0.0,0.0,
+2,Basic Attack Stage 2 DMG,ATK,Basic Attack,150.4,2.23,4.45,0.712,2225.0,0.0,0.0,0.0,0.0,
+3,Basic Attack Stage 3 DMG,ATK,Basic Attack,150.6,2.4,4.5,0.711,2250.0,0.0,0.0,0.0,0.0,
+4,Basic Attack Stage 4 DMG,ATK,Basic Attack,96.33,1.43,2.85,0.456,1425.0,0.0,0.0,0.0,0.0,
+5,Heavy Attack DMG,ATK,Heavy Attack,91.26,1.35,2.7,0.432,1350.0,0.0,0.0,0.0,0.0,
+6,Mid-air Attack Stage 1 DMG,ATK,Basic Attack,57.46,0.85,1.7,0.272,850.0,0.0,0.0,0.0,0.0,
+7,Mid-air Attack Stage 2 Scythe: Dissection DMG,ATK,Basic Attack,94.09,1.4,2.5,0.4,1250.0,0.0,0.0,0.0,0.0,
+8,Mid-air Attack Stage 3 Scythe: Dissection DMG,ATK,Basic Attack,143.1,2.73,3.96,0.632,1976.0,0.0,0.0,0.0,0.0,
+9,Mid-air Attack Stage 2 Scythe: Resction DMG,ATK,Basic Attack,100.84,1.5,2.7,0.432,1350.0,0.0,0.0,0.0,0.0,
+10,Mid-air Attack Stage 3 Scythe: Resction DMG,ATK,Basic Attack,149.84,2.82,4.16,0.664,2076.0,0.0,0.0,0.0,0.0,
+11,Mid-air Attack Stage 4 DMG,ATK,Basic Attack,104.78,1.55,1.0,0.496,1550.0,0.0,0.0,0.0,0.0,
+12,Ground Dodge Counter DMG,ATK,Basic Attack,251.8,2.24,7.46,0.712,2226.0,0.0,0.0,0.0,0.0,
+13,Mid-air Dodge Counter DMG,ATK,Basic Attack,256.87,2.3,7.6,0.736,2300.0,0.0,0.0,0.0,0.0,
+14,Golden Reflux DMG,ATK,Resonance Skill,201.2,2.3,4.6,0.736,2300.0,0.0,0.0,0.0,0.0,
+15,Aureole of Execution: Ring DMG,ATK,Basic Attack,221.33,8.0,10.0,1.04,3250.0,0.0,0.0,0.0,0.0,
+16,Aureole of Execution: Breach DMG,ATK,Basic Attack,287.73,8.01,10.02,1.032,3225.0,0.0,0.0,0.0,0.0,
+17,Aureole of Execution: Glare DMG,ATK,Basic Attack,354.11,6.0,10.0,0.784,2450.0,0.0,0.0,0.0,0.0,
+18,Basic Attack - Golden Impale DMG,ATK,Basic Attack,155.47,2.3,4.6,0.736,2300.0,0.0,0.0,0.0,0.0,
+19,Ichor Deposit DMG,ATK,Basic Attack,153.45,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+20,Rewritten in Winter's Margins DMG,ATK,Basic Attack,994.09,0.0,20.0,6.72,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 20
+21,Before Injection of Dawn DMG,ATK,Intro Skill,218.01,10.02,10.0,1.032,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+22,Gavel of Earthshaker DMG,ATK,Basic Attack,306.9,6.0,10.0,0.808,2525.0,0.0,0.0,0.0,0.0,Extra Concerto: 10

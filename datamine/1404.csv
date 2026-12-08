@@ -1,0 +1,20 @@
+ID,Skill Name,Property,Type,DMG,Resonance Energy,Concerto Energy,Off-Tune,SpecialEnergy1,SpecialEnergy2,SpecialEnergy3,SpecialEnergy4,SpecialEnergy5,Comments
+1,Stage 1 DMG,ATK,Basic Attack,73.16,0.92,1.84,0.2944,0.0,0.0,0.0,0.0,0.0,
+2,Stage 2 DMG,ATK,Basic Attack,43.73,0.55,1.1,0.176,0.0,0.0,0.0,0.0,0.0,
+3,Stage 3 DMG,ATK,Basic Attack,181.9,2.25,4.55,0.732,0.0,0.0,0.0,0.0,0.0,
+4,Stage 4 DMG,ATK,Basic Attack,132.4,1.66,3.32,0.5328,0.0,0.0,0.0,0.0,0.0,
+5,Stage 5 DMG,ATK,Basic Attack,472.1,5.87,11.83,1.9,0.0,0.0,0.0,0.0,0.0,
+6,Heavy Attack DMG,ATK,Heavy Attack,133.2,1.62,3.3,0.5364,0.0,0.0,0.0,0.0,0.0,
+7,Windborne Strike Damage,ATK,Heavy Attack,105.96,1.33,2.66,0.4264,0.0,0.0,0.0,0.0,0.0,
+8,Abyssal Slash Damage,ATK,Heavy Attack,81.71,1.02,2.05,0.3288,0.0,0.0,0.0,0.0,0.0,
+9,Mid-air Attack DMG,ATK,Basic Attack,123.26,0.51,1.0,0.496,0.0,0.0,0.0,0.0,0.0,
+10,Banner Of Triumph Damage,ATK,Basic Attack,79.52,1.0,2.0,0.32,0.0,0.0,0.0,0.0,0.0,
+11,Mid-air Attack Follow-Up DMG,ATK,Basic Attack,155.66,1.95,3.91,0.6264,0.0,0.0,0.0,0.0,0.0,
+12,Dodge Counter DMG,ATK,Basic Attack,251.68,3.16,3.32,0.5328,0.0,0.0,0.0,0.0,0.0,
+13,Windqueller DMG,ATK,Resonance Skill,425.44,9.0,16.0,0.648,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 16
+14,Lance of Qingloong Stage 1 DMG,ATK,Heavy Attack,524.16,3.76,7.6,1.2272,0.0,0.0,0.0,0.0,0.0,
+15,Lance Of Qingloong Stage 2 DMG,ATK,Heavy Attack,492.4,3.6,7.2,1.1528,0.0,0.0,0.0,0.0,0.0,
+16,Lance Of Qingloong Stage 3 DMG,ATK,Heavy Attack,534.08,3.84,7.76,1.2504,0.0,0.0,0.0,0.0,0.0,
+17,Emerald Storm - Prelude DMG,,Resonance Liberation,0,0,20.0,0,0,0,0,0,0,Extra Concerto: 20
+18,Tactical Strike DMG,ATK,Intro Skill,198.81,10.0,10.0,0.7416,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+19,Emerald Storm: Finale Damage,ATK,Heavy Attack,714.55,0.0,0.0,10.752,0.0,0.0,0.0,0.0,0.0,

@@ -1,0 +1,26 @@
+ID,Skill Name,Property,Type,DMG,Resonance Energy,Concerto Energy,Off-Tune,SpecialEnergy1,SpecialEnergy2,SpecialEnergy3,SpecialEnergy4,SpecialEnergy5,Comments
+1,Basic Attack - Aemeath Stage 1 DMG,ATK,Basic Attack,46.35,0.84,1.67,0.2664,0.0,329.0,0.0,0.0,0.0,
+2,Basic Attack - Aemeath Stage 2 DMG,ATK,Basic Attack,69.46,1.26,2.5,0.3993,0.0,644.0,0.0,0.0,0.0,
+3,Basic Attack - Aemeath Stage 3 DMG,ATK,Basic Attack,93.15,1.69,3.37,0.5355,0.0,1666.0,0.0,0.0,0.0,
+4,Basic Attack - Aemeath Stage 4 DMG,ATK,Basic Attack,134.59,2.47,4.88,0.7737,0.0,2331.0,0.0,0.0,0.0,
+5,Heavy Attack - Aemeath Charged I DMG,ATK,Resonance Liberation,92.83,1.68,3.34,0.5337,0.0,0.0,0.0,0.0,0.0,
+6,Heavy Attack - Aemeath Charged II DMG,ATK,Resonance Liberation,232.0,4.18,8.35,1.3337,0.0,0.0,0.0,0.0,0.0,
+7,Mid-air Attack - Aemeath DMG,ATK,Basic Attack,86.29,1.55,3.1,0.496,0.0,1171.0,0.0,0.0,0.0,
+8,Dodge Counter - Aemeath DMG,ATK,Basic Attack,260.15,3.19,6.37,1.0155,0.0,2899.0,0.0,0.0,0.0,
+9,Sync Strike: Armament Merge DMG,ATK,Resonance Skill,134.59,2.43,4.85,0.7737,0.0,1979.0,0.0,0.0,0.0,
+10,Sync Strike: Call of Dawn DMG,ATK,Resonance Skill,163.27,2.96,5.88,0.9386,0.0,2218.0,0.0,0.0,0.0,
+11,Basic Attack - Mech Stage 1 DMG,ATK,Basic Attack,69.6,1.26,2.52,0.4002,0.0,645.0,0.0,0.0,0.0,
+12,Basic Attack - Mech Stage 2 DMG,ATK,Basic Attack,92.83,1.68,3.34,0.5337,0.0,960.0,0.0,0.0,0.0,
+13,Basic Attack - Mech Stage 3 DMG,ATK,Basic Attack,116.53,2.1,4.19,0.6702,0.0,1988.0,0.0,0.0,0.0,
+14,Basic Attack - Mech Stage 4 DMG,ATK,Resonance Skill,134.59,2.43,4.85,0.7737,0.0,2178.0,0.0,0.0,0.0,
+15,Heavy Attack - Mech Charged I DMG,ATK,Resonance Liberation,92.83,1.67,3.34,0.5336,0.0,0.0,0.0,0.0,0.0,
+16,Heavy Attack - Mech Charged II DMG,ATK,Resonance Liberation,232.0,4.17,8.34,1.3336,0.0,0.0,0.0,0.0,0.0,
+17,Mid-air Attack - Mech DMG,ATK,Basic Attack,86.31,1.56,3.12,0.496,0.0,1173.0,0.0,0.0,0.0,
+18,Dodge Counter - Mech DMG,ATK,Basic Attack,283.49,3.6,7.19,1.1502,0.0,3220.0,0.0,0.0,0.0,
+19,Heavenfall Edict: Overdrive DMG,ATK,Resonance Liberation,1004.02,0.0,20.0,8.4,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 20
+20,Heavenfall Edict: Finale DMG,ATK,Resonance Liberation,1789.29,20.0,20.0,8.4,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 20
+21,Songs Across the Universe DMG,ATK,Intro Skill,134.58,10.0,10.0,0.7737,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+22,Debut of Meteoric Radiance DMG,ATK,Intro Skill,163.25,10.0,10.0,0.9385,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+23,Seraphic Duet: Encore DMG,ATK,Resonance Liberation,357.9,5.0,10.0,1.6,0.0,0.0,0.0,0.0,0.0,
+24,Seraphic Duet: Overture DMG,ATK,Resonance Liberation,357.95,5.05,10.04,1.6004,0.0,0.0,0.0,0.0,0.0,
+25,Tune Rupture Response - Starburst DMG,ATK,Tune Rupture - Shifting,596.43,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,

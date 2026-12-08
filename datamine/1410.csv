@@ -1,0 +1,21 @@
+ID,Skill Name,Property,Type,DMG,Resonance Energy,Concerto Energy,Off-Tune,SpecialEnergy1,SpecialEnergy2,SpecialEnergy3,SpecialEnergy4,SpecialEnergy5,Comments
+1,Moonring - Basic Attack 1 DMG,ATK,Basic Attack,87.68,1.23,1.23,0.392,0.0,0.0,0.0,0.0,0.0,
+2,Moonring - Basic Attack 2 DMG,ATK,Basic Attack,139.58,1.97,1.97,0.6242,0.0,0.0,0.0,0.0,0.0,
+3,Moonring - Basic Attack 3 DMG,ATK,Basic Attack,266.61,3.73,3.73,1.1921,0.0,0.0,0.0,0.0,0.0,
+4,Moonbow - Basic Attack 1 DMG,ATK,Resonance Liberation,126.45,2.33,2.65,0.424,0.0,0.0,0.0,0.0,0.0,
+5,Moonbow - Basic Attack 2 DMG,ATK,Resonance Liberation,167.01,3.27,3.51,0.5601,0.0,0.0,0.0,0.0,0.0,
+6,Moonbow - Basic Attack 3 DMG,ATK,Resonance Liberation,334.02,6.0,7.0,1.12,0.0,0.0,0.0,0.0,0.0,
+7,Moonbow - Dodge Counter DMG,ATK,Resonance Liberation,310.17,1.77,3.51,0.5601,0.0,0.0,0.0,0.0,0.0,
+8,Pulse of Origins DMG,ATK,Resonance Skill,261.07,4.58,6.0,0.8086,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 6
+9,Closing Refrain DMG,ATK,Resonance Skill,426.46,8.15,8.0,1.32,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 8
+10,Arc Beyond the Edge DMG,ATK,Resonance Liberation,439.58,9.36,8.0,1.072,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 8
+11,Beneath Lunar Tides DMG,ATK,Resonance Liberation,1093.46,0.0,20.0,9.6,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 20
+12,Illuminated Manifestation DMG,ATK,Intro Skill,159.09,10.0,10.0,1.04,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+13,Flux - Moonbow DMG,ATK,Resonance Liberation,250.51,3.5,7.0,1.12,0.0,0.0,0.0,0.0,0.0,
+14,Flux - Moonring DMG,ATK,Resonance Liberation,316.72,4.44,8.88,1.416,0.0,0.0,0.0,0.0,0.0,
+15,Enhanced Moonbow - Basic Attack 1 DMG,ATK,Resonance Liberation,205.97,2.33,2.65,0.424,0.0,0.0,0.0,0.0,0.0,
+16,Enhanced Moonbow - Basic Attack 2 DMG,ATK,Resonance Liberation,286.29,3.27,3.51,0.5601,0.0,0.0,0.0,0.0,0.0,
+17,Enhanced Moonbow - Basic Attack 3 DMG,ATK,Resonance Liberation,532.82,6.0,7.0,1.12,0.0,0.0,0.0,0.0,0.0,
+18,Enhanced Moonbow - Dodge Counter DMG,ATK,Resonance Liberation,469.2,1.77,3.51,0.5601,0.0,0.0,0.0,0.0,0.0,
+19,Enhanced Arc Beyond the Edge DMG,ATK,Resonance Liberation,638.38,9.36,0.0,1.072,0.0,0.0,0.0,0.0,0.0,
+20,Absolute Fullness DMG,ATK,Resonance Liberation,159.05,5.0,0.0,0.24,0.0,0.0,0.0,0.0,0.0,

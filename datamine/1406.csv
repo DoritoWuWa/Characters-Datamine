@@ -1,0 +1,16 @@
+ID,Skill Name,Property,Type,DMG,Resonance Energy,Concerto Energy,Off-Tune,SpecialEnergy1,SpecialEnergy2,SpecialEnergy3,SpecialEnergy4,SpecialEnergy5,Comments
+1,Stage 1 DMG,ATK,Basic Attack,35.31,0.76,2.41,0.2408,0.0,0.0,0.0,0.0,0.0,
+2,Stage 2 DMG,ATK,Basic Attack,86.1,1.84,5.88,0.5872,0.0,0.0,0.0,0.0,0.0,
+3,Stage 3 DMG,ATK,Basic Attack,104.8,2.24,7.15,0.7144,10.0,0.0,0.0,0.0,0.0,
+4,Stage 4 DMG,ATK,Basic Attack,76.72,1.64,5.24,0.5232,10.0,0.0,0.0,0.0,0.0,
+5,Heavy Attack DMG,ATK,Heavy Attack,53.73,1.17,3.69,0.3666,0.0,0.0,0.0,0.0,0.0,
+6,Razor Wind DMG,ATK,Heavy Attack,80.83,1.73,5.53,0.5513,0.0,0.0,0.0,0.0,0.0,
+7,Mid-air Attack DMG,ATK,Basic Attack,140.76,0.52,9.6,0.96,0.0,0.0,0.0,0.0,0.0,
+8,Awakening Gale DMG,ATK,Resonance Skill,166.1,5.0,10.0,0.7553,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+9,Skyfall Severance DMG,ATK,Resonance Skill,175.26,2.52,5.0,0.8001,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 5
+10,Omega Storm DMG,ATK,Resonance Liberation,536.79,0.0,20.0,4.8,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 20
+11,Relentless Squall DMG,ATK,Intro Skill,198.82,10.0,10.0,1.1465,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+12,Cloudburst Dance Stage 1 DMG,ATK,Resonance Skill,128.8,0.92,2.93,0.2928,25.0,0.0,0.0,0.0,0.0,
+13,Cloudburst Dance Stage 2 DMG,ATK,Resonance Skill,141.47,1.01,3.22,0.3216,25.0,0.0,0.0,0.0,0.0,
+14,Unbound Flow Stage 1 DMG,ATK,Resonance Skill,171.5,10.0,0.0,2.985,0.0,0.0,0.0,0.0,0.0,
+15,Unbound Flow Stage 2 DMG,ATK,Resonance Skill,723.03,20.0,0.0,2.8288,0.0,0.0,0.0,0.0,0.0,

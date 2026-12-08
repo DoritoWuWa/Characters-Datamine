@@ -1,0 +1,21 @@
+ID,Skill Name,Property,Type,DMG,Resonance Energy,Concerto Energy,Off-Tune,SpecialEnergy1,SpecialEnergy2,SpecialEnergy3,SpecialEnergy4,SpecialEnergy5,Comments
+1,Basic Attack 1 DMG,ATK,Basic Attack,62.53,0.93,1.85,0.296,-615.0,0.0,0.0,0.0,0.0,
+2,Basic Attack 2 DMG,ATK,Basic Attack,92.96,1.38,2.76,0.44,-914.0,0.0,0.0,0.0,0.0,
+3,Basic Attack 3 DMG,ATK,Basic Attack,152.1,2.25,4.5,0.72,-1494.0,0.0,0.0,0.0,0.0,
+4,Basic Attack 4 DMG,ATK,Basic Attack,494.0,5.4,10.8,1.728,-3600.0,0.0,0.0,0.0,0.0,
+5,Basic Attack 5 DMG,ATK,Basic Attack,192.68,2.88,5.72,0.912,-1896.0,0.0,0.0,0.0,0.0,
+6,Heavy Attack DMG,ATK,Heavy Attack,264.42,3.33,6.66,1.0641,-2208.0,0.0,0.0,0.0,0.0,
+7,Mid-air Attack DMG,ATK,Basic Attack,131.22,1.66,3.3,0.528,-1096.0,0.0,0.0,0.0,0.0,
+8,Dodge Counter DMG,ATK,Basic Attack,298.2,2.25,4.5,0.72,-2490.0,0.0,0.0,0.0,0.0,
+9,Crimson Blossom DMG,ATK,Basic Attack,227.24,3.18,7.0,1.016,-2110.0,0.0,0.0,0.0,0.0,Extra Concerto: 7
+10,Vining Waltz 1 DMG,ATK,Basic Attack,96.33,1.43,2.85,0.456,-947.0,0.0,0.0,0.0,0.0,
+11,Vining Waltz 2 DMG,ATK,Basic Attack,91.26,1.36,2.7,0.432,-898.0,0.0,0.0,0.0,0.0,
+12,Vining Waltz 3 DMG,ATK,Basic Attack,131.7,1.44,2.88,0.4608,-960.0,0.0,0.0,0.0,0.0,
+13,Vining Waltz 4 DMG,ATK,Basic Attack,202.77,3.0,6.0,0.96,-1992.0,0.0,0.0,0.0,0.0,
+14,Floral Ravage DMG,ATK,Basic Attack,263.05,3.7,7.0,1.176,-2445.0,0.0,0.0,0.0,0.0,Extra Concerto: 7
+15,Vining Ronde DMG,ATK,Basic Attack,158.85,2.37,4.71,0.7521,-1563.0,0.0,0.0,0.0,0.0,
+16,Atonement DMG,ATK,Basic Attack,226.66,1.36,2.7,0.432,-1894.0,0.0,0.0,0.0,0.0,
+17,Blazing Waltz DMG,ATK,Basic Attack,417.05,4.56,9.12,1.4592,-3040.0,0.0,0.0,0.0,0.0,
+18,Fervor Efflorescent DMG,ATK,Resonance Liberation,1202.81,0.0,20.0,8.4,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 20
+19,Everblooming DMG,ATK,Intro Skill,198.81,10.0,10.0,0.96,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+20,Ephemeral DMG,ATK,Basic Attack,1262.45,12.0,0.0,6.08,0.0,0.0,0.0,0.0,0.0,

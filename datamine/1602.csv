@@ -1,0 +1,21 @@
+ID,Skill Name,Property,Type,DMG,Resonance Energy,Concerto Energy,Off-Tune,SpecialEnergy1,SpecialEnergy2,SpecialEnergy3,SpecialEnergy4,SpecialEnergy5,Comments
+1,Stage 1 DMG,ATK,Basic Attack,57.26,0.9,1.08,0.168,0.0,0.0,0.0,0.0,0.0,
+2,Stage 2 DMG,ATK,Basic Attack,58.85,0.92,1.11,0.296,0.0,0.0,0.0,0.0,0.0,
+3,Stage 3 DMG,ATK,Basic Attack,79.53,1.25,1.5,0.312,0.0,0.0,0.0,0.0,0.0,
+4,Heavy Attack DMG,ATK,Heavy Attack,111.36,1.74,2.1,0.5358,0.0,0.0,0.0,0.0,0.0,
+5,Mid-air Attack DMG,ATK,Basic Attack,98.61,0.51,1.0,0.96,0.0,0.0,0.0,0.0,0.0,
+6,Dodge Counter DMG,ATK,Basic Attack,190.86,3.0,1.8,0.48,0.0,0.0,0.0,0.0,0.0,
+7,Carmine Gleam Damage,ATK,Resonance Skill,76.36,1.2,0.0,0.296,0.0,0.0,0.0,0.0,0.0,
+8,Crimson Erosion Stage 1 DMG,ATK,Resonance Skill,128.84,2.5,0.0,0.424,0.0,0.0,0.0,0.0,0.0,
+9,Crimson Erosion Stage 2 DMG,ATK,Resonance Skill,119.3,2.5,0.0,0.4,0.0,0.0,0.0,0.0,0.0,
+10,Sanguine Pulse Stage 1 DMG,ATK,Resonance Skill,112.14,3.0,0.0,0.376,0.0,0.0,0.0,0.0,0.0,
+11,Sanguine Pulse Stage 2 DMG,ATK,Resonance Skill,128.85,3.0,0.0,0.4239,0.0,0.0,0.0,0.0,0.0,
+12,Sanguine Pulse Stage 3 DMG,ATK,Resonance Skill,193.26,3.75,0.0,0.636,0.0,0.0,0.0,0.0,0.0,
+13,Consecutive Attack DMG,ATK,Resonance Liberation,392.72,0.0,0.0,3.072,0.0,0.0,0.0,0.0,0.0,
+14,Scarlet Burst Damage,ATK,Resonance Liberation,392.65,0.0,0.0,3.072,0.0,0.0,0.0,0.0,0.0,
+15,Crimson Bloom DMG,,Resonance Liberation,0,0,20.0,0,0,0,0,0,0,Extra Concerto: 20
+16,Vindication DMG,ATK,Intro Skill,198.84,10.0,10.0,1.224,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+17,Chaoscleave Damage,ATK,Heavy Attack,417.55,14.0,50.0,1.1578,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 50
+18,Scatterbloom Damage,ATK,Heavy Attack,178.93,6.0,0.0,0.536,0.0,0.0,0.0,0.0,0.0,
+19,Full Energy Chaoscleave Damage,ATK,Heavy Attack,1002.05,14.0,0.0,1.1578,0.0,0.0,0.0,0.0,0.0,
+20,Full Energy Scatterbloom Damage,ATK,Heavy Attack,429.43,6.0,0.0,0.536,0.0,0.0,0.0,0.0,0.0,

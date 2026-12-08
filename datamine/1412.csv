@@ -1,0 +1,20 @@
+ID,Skill Name,Property,Type,DMG,Resonance Energy,Concerto Energy,Off-Tune,SpecialEnergy1,SpecialEnergy2,SpecialEnergy3,SpecialEnergy4,SpecialEnergy5,Comments
+1,Basic Attack Stage 1 DMG,ATK,Basic Attack,52.97,0.84,1.67,0.2664,0.0,0.0,0.0,0.0,0.0,
+2,Basic Attack Stage 2 DMG,ATK,Basic Attack,100.68,1.6,3.18,0.5064,0.0,0.0,0.0,0.0,0.0,
+3,Basic Attack Stage 3 DMG,ATK,Basic Attack,111.36,1.76,3.5,0.56,0.0,0.0,0.0,0.0,0.0,
+4,Basic Attack Stage 4 DMG,ATK,Basic Attack,206.79,3.27,6.51,1.04,0.0,0.0,0.0,0.0,0.0,
+5,Basic Attack - Elucidated DMG,ATK,Echo Skill,307.79,2.6,5.19,0.8259,0.0,0.0,0.0,0.0,0.0,
+6,Heavy Attack DMG,ATK,Heavy Attack,116.28,1.84,3.66,0.5848,0.0,0.0,0.0,0.0,0.0,
+7,Mid-air Attack DMG,ATK,Basic Attack,104.78,1.55,3.1,0.496,0.0,0.0,0.0,0.0,0.0,
+8,Dodge Counter DMG,ATK,Basic Attack,219.7,3.26,6.5,1.0026,0.0,0.0,0.0,0.0,0.0,
+9,Mid-air Dodge Counter DMG,ATK,Basic Attack,206.17,3.05,6.1,0.992,0.0,0.0,0.0,0.0,0.0,
+10,BOOMY BOOM! DMG,ATK,Resonance Skill,143.15,2.25,4.5,0.72,0.0,0.0,0.0,0.0,0.0,
+11,BIG BOOMY BOOM! DMG,ATK,Echo Skill,288.09,2.45,4.86,0.7729,0.0,0.0,0.0,0.0,0.0,
+12,Soliskin to the Aid DMG,ATK,Echo Skill,278.26,2.36,4.68,0.7466,0.0,0.0,0.0,0.0,0.0,
+13,Where Trust Leads Me! DMG,ATK,Echo Skill,861.43,0.0,20.0,5.04,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 20
+14,Solsworn Etymology DMG,ATK,Intro Skill,163.42,10.0,10.0,0.7736,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+15,Heavy Attack - Schemata of Runes DMG,ATK,Echo Skill,132.51,3.34,0.5,0.2664,0.0,0.0,0.0,0.0,0.0,
+16,Runic Outburst DMG,ATK,Echo Skill,588.34,10.0,7.0,2.48,0.0,0.0,0.0,0.0,0.0,
+17,Runic Chain Whip DMG,ATK,Echo Skill,397.58,10.01,7.03,2.4802,0.0,0.0,0.0,0.0,0.0,
+18,Runic Soliskin DMG,ATK,Echo Skill,397.54,10.0,7.0,2.48,0.0,0.0,0.0,0.0,0.0,
+19,Forte Circuit - Learn My True Name DMG,ATK,Echo Skill,1211.48,5.43,30.0,10.1336,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10

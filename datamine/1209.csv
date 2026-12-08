@@ -1,0 +1,20 @@
+ID,Skill Name,Property,Type,DMG,Resonance Energy,Concerto Energy,Off-Tune,SpecialEnergy1,SpecialEnergy2,SpecialEnergy3,SpecialEnergy4,SpecialEnergy5,Comments
+1,Basic Attack Stage 1 DMG,ATK,Basic Attack,55.69,0.89,2.8,0.28,0.0,0.0,0.0,0.0,0.0,
+2,Basic Attack Stage 2 DMG,ATK,Basic Attack,119.32,1.92,6.0,0.6,0.0,0.0,0.0,0.0,0.0,
+3,Basic Attack Stage 3 DMG,ATK,Basic Attack,103.4,1.67,5.2,0.52,0.0,0.0,0.0,0.0,0.0,
+4,Basic Attack Stage 4 DMG,ATK,Basic Attack,135.2,2.13,6.8,0.68,0.0,0.0,0.0,0.0,0.0,
+5,Basic Attack - Wide Field Observation Mode Stage 1 DMG,ATK,Basic Attack,55.68,0.88,1.4,0.28,0.0,0.0,0.0,0.0,0.0,
+6,Basic Attack - Wide Field Observation Mode Stage 2 DMG,ATK,Basic Attack,103.4,1.64,2.56,0.52,0.0,0.0,0.0,0.0,0.0,
+7,Basic Attack - Wide Field Observation Mode Stage 3 DMG,ATK,Basic Attack,103.42,1.64,2.56,0.52,0.0,0.0,0.0,0.0,0.0,
+8,Heavy Attack DMG,ATK,Heavy Attack,37.0,0.79,2.5,0.248,0.0,0.0,0.0,0.0,0.0,
+9,Mid-air Attack DMG,ATK,Basic Attack,98.61,1.55,4.96,0.496,0.0,0.0,0.0,0.0,0.0,
+10,Dodge Counter DMG,ATK,Basic Attack,162.23,2.55,8.16,0.816,0.0,0.0,0.0,0.0,0.0,
+11,Dodge Counter - Wide Field Observation Mode DMG,ATK,Basic Attack,103.4,1.64,2.56,0.52,0.0,0.0,0.0,0.0,0.0,
+12,Optimal Solution DMG,ATK,Resonance Skill,179.73,3.96,9.04,0.904,0.0,0.0,0.0,0.0,0.0,
+13,Distributed Array DMG,ATK,Resonance Skill,159.08,18.52,10.0,0.8,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+14,Critical Protocol DMG,DEF,Resonance Liberation,522.33,0.0,20.0,7.2,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 20
+15,Convergence DMG,ATK,Intro Skill,202.79,10.0,10.0,1.36,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+16,Syntony Field DMG,ATK,Resonance Liberation,198.85,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+17,Heavy Attack - Geopotential Shift DMG,ATK,Heavy Attack,143.16,3.01,9.61,0.96,0.0,0.0,0.0,0.0,0.0,
+18,Heavy Attack - Inversion DMG,ATK,Heavy Attack,258.46,3.25,11.96,1.04,0.0,0.0,0.0,0.0,0.0,
+19,Tune Rupture Response - Particle Jet DMG,ATK,Tune Rupture - Shifting,298.22,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,

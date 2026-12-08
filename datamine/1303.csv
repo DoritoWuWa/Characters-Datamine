@@ -1,0 +1,24 @@
+ID,Skill Name,Property,Type,DMG,Resonance Energy,Concerto Energy,Off-Tune,SpecialEnergy1,SpecialEnergy2,SpecialEnergy3,SpecialEnergy4,SpecialEnergy5,Comments
+1,Stage 1 DMG,ATK,Basic Attack,49.11,0.77,2.46,0.248,0.0,0.0,0.0,0.0,0.0,
+2,Stage 2 DMG,ATK,Basic Attack,103.62,1.62,5.2,0.52,0.0,0.0,0.0,0.0,0.0,
+3,Stage 3 DMG,ATK,Basic Attack,109.2,1.7,5.46,0.552,0.0,0.0,0.0,0.0,0.0,
+4,Stage 4 DMG,ATK,Basic Attack,103.62,1.62,5.2,0.52,0.0,0.0,0.0,0.0,0.0,
+5,Stage 5 DMG,ATK,Basic Attack,163.7,2.56,8.21,0.824,0.0,0.0,0.0,0.0,0.0,
+6,Heavy Attack DMG,ATK,Heavy Attack,159.05,2.5,8.0,0.8,0.0,0.0,0.0,0.0,0.0,
+7,Mid-air Attack DMG,ATK,Basic Attack,98.61,0.51,1.0,0.496,0.0,0.0,0.0,0.0,0.0,
+8,Dodge Counter DMG,ATK,Basic Attack,229.04,3.6,6.72,0.672,0.0,0.0,0.0,0.0,0.0,
+9,Leihuang Master DMG,DEF,Resonance Skill,23.86,3.0,3.0,0.584,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 3
+10,Thunder Wedge Coordinated Attack DMG,DEF,Resonance Skill,7.96,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+11,Thunder Wedge Detonation Damage,DEF,Resonance Skill,59.65,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,
+12,Rumbling Spark Damage,DEF,Resonance Skill,108.54,15.0,25.0,0.808,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 25
+13,Blazing Might DMG,DEF,Resonance Liberation,349.92,0.0,20.0,10.7784,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 20
+14,Thunder Bombardment DMG,DEF,Intro Skill,63.62,10.0,10.0,1.2696,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+15,Thunder Uprising Damage,DEF,Resonance Skill,39.77,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+16,Lightning Infused Basic Attack Stage 1 DMG,DEF,Basic Attack,24.56,0.77,2.46,0.248,0.0,0.0,0.0,0.0,0.0,
+17,Lightning Infused Basic Attack Stage 2 DMG,DEF,Basic Attack,51.82,1.62,5.2,0.52,0.0,0.0,0.0,0.0,0.0,
+18,Lightning Infused Basic Attack Stage 3 DMG,DEF,Basic Attack,54.6,1.7,5.46,0.552,0.0,0.0,0.0,0.0,0.0,
+19,Lightning Infused Basic Attack Stage 4 DMG,DEF,Basic Attack,57.3,1.8,5.75,0.576,0.0,0.0,0.0,0.0,0.0,
+20,Lightning Infused Basic Attack Stage 5 DMG,DEF,Basic Attack,81.85,2.55,8.21,0.8264,0.0,0.0,0.0,0.0,0.0,
+21,Lightning Infused Heavy Attack DMG,DEF,Heavy Attack,31.02,0.97,3.12,0.312,0.0,0.0,0.0,0.0,0.0,
+22,Thunderweaver Damage,DEF,Basic Attack,72.38,2.27,7.28,0.728,0.0,0.0,0.0,0.0,0.0,
+23,Lightning Infused Dodge Counter DMG,DEF,Basic Attack,108.17,4.24,8.8,0.88,0.0,0.0,0.0,0.0,0.0,

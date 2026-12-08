@@ -1,0 +1,26 @@
+ID,Skill Name,Property,Type,DMG,Resonance Energy,Concerto Energy,Off-Tune,SpecialEnergy1,SpecialEnergy2,SpecialEnergy3,SpecialEnergy4,SpecialEnergy5,Comments
+1,Basic Attack Stage 1 DMG,ATK,Heavy Attack,59.18,0.83,1.16,0.2646,0.0,0.0,0.0,0.0,0.0,
+2,Basic Attack Stage 2 DMG,ATK,Heavy Attack,131.53,1.85,2.59,0.588,0.0,0.0,0.0,0.0,0.0,
+3,Basic Attack Stage 3 DMG,ATK,Heavy Attack,142.98,2.0,2.8,0.6394,0.0,0.0,0.0,0.0,0.0,
+4,Basic Attack Stage 4 DMG,ATK,Echo Skill,177.86,2.49,3.48,0.7952,0.0,0.0,0.0,0.0,0.0,
+5,Dodge Counter - Blood for Blood DMG,ATK,Heavy Attack,205.24,2.0,2.8,0.6394,0.0,0.0,0.0,0.0,0.0,
+6,Mid-air Attack - Ashfall Barrage Plunging Attack DMG,ATK,Heavy Attack,143.15,2.0,2.8,0.64,0.0,0.0,0.0,0.0,0.0,
+7,Mid-air Attack - Ashfall Barrage Sustained Fire DMG,ATK,Heavy Attack,26.84,0.38,0.53,0.12,0.0,0.0,0.0,0.0,0.0,
+8,Heavy Attack - Volley of Death Stage 1 DMG,ATK,Heavy Attack,106.6,1.5,2.1,0.4766,0.0,0.0,0.0,0.0,0.0,
+9,Heavy Attack - Volley of Death Stage 2 DMG,ATK,Heavy Attack,69.18,0.98,1.36,0.3094,0.0,0.0,0.0,0.0,0.0,
+10,Heavy Attack - Volley of Death Stage 3 DMG,ATK,Echo Skill,167.7,2.37,3.29,0.7499,0.0,0.0,0.0,0.0,0.0,
+11,Resonance Skill - Encroach DMG,ATK,Heavy Attack,35.78,6.59,2.22,0.5039,0.0,0.0,0.0,0.0,0.0,
+12,Resonance Skill - Ascent of Malice DMG,ATK,Heavy Attack,103.14,14.76,10.0,0.5588,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+13,Resonance Liberation - Hellfire Absolution DMG,ATK,Echo Skill,1109.04,0.0,20.0,8.4003,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 20
+14,Intro Skill - Hellflare Overload DMG,ATK,Intro Skill,94.12,10.0,10.0,0.4208,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+15,Basic Attack - Seraphic Execution Stage 1 DMG,ATK,Heavy Attack,58.99,1.0,5.54,0.2374,0.0,0.0,0.0,0.0,0.0,
+16,Basic Attack - Seraphic Execution Stage 2 DMG,ATK,Heavy Attack,139.19,2.0,6.95,0.56,0.0,0.0,0.0,0.0,0.0,
+17,Basic Attack - Seraphic Execution Stage 3 DMG,ATK,Heavy Attack,243.17,3.34,8.79,0.9786,0.0,0.0,0.0,0.0,0.0,
+18,Basic Attack - Seraphic Execution Stage 4 DMG,ATK,Echo Skill,181.47,2.56,7.7,0.7305,0.0,0.0,0.0,0.0,0.0,
+19,Basic Attack - Seraphic Execution Stage 5 DMG,ATK,Echo Skill,224.27,3.08,8.46,0.9025,0.0,0.0,0.0,0.0,0.0,
+20,Heavy Attack - Flamewing Verdict Stage 1 DMG,ATK,Heavy Attack,118.44,1.74,6.6,0.4766,0.0,0.0,0.0,0.0,0.0,
+21,Heavy Attack - Flamewing Verdict Stage 2 DMG,ATK,Heavy Attack,76.7,1.22,5.86,0.3086,0.0,0.0,0.0,0.0,0.0,
+22,Heavy Attack - Flamewing Verdict Stage 3 DMG,ATK,Echo Skill,176.84,2.49,7.64,0.7117,0.0,0.0,0.0,0.0,0.0,
+23,Mid-air Attack - Hellsent Barrage Plunging Attack DMG,ATK,Heavy Attack,159.05,2.0,2.8,0.64,0.0,0.0,0.0,0.0,0.0,
+24,Mid-air Attack - Hellsent Barrage Sustained Fire DMG,ATK,Heavy Attack,29.83,0.38,0.53,0.12,0.0,0.0,0.0,0.0,0.0,
+25,Resonance Skill - Ravage DMG,ATK,Heavy Attack,35.78,6.59,2.22,0.5039,0.0,0.0,0.0,0.0,0.0,

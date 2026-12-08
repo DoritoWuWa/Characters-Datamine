@@ -1,0 +1,15 @@
+ID,Skill Name,Property,Type,DMG,Resonance Energy,Concerto Energy,Off-Tune,SpecialEnergy1,SpecialEnergy2,SpecialEnergy3,SpecialEnergy4,SpecialEnergy5,Comments
+1,Basic Attack 1 DMG,ATK,Basic Attack,58.98,0.88,1.76,0.2792,0.0,0.0,0.0,0.0,0.0,
+2,Basic Attack 2 DMG,ATK,Basic Attack,70.98,1.06,2.1,0.336,0.0,0.0,0.0,0.0,0.0,
+3,Basic Attack 3 DMG,ATK,Basic Attack,109.35,1.62,3.24,0.5178,0.0,0.0,0.0,0.0,0.0,
+4,Basic Attack 4 DMG,ATK,Basic Attack,169.02,2.51,5.02,0.8,0.0,0.0,0.0,0.0,0.0,
+5,Mid-air Attack 1 DMG,ATK,Basic Attack,61.35,0.91,1.82,0.2904,0.0,0.0,0.0,0.0,0.0,
+6,Mid-air Attack 2 DMG,ATK,Basic Attack,101.74,1.52,3.02,0.4816,0.0,0.0,0.0,0.0,0.0,
+7,Mid-air Attack 3 DMG,ATK,Basic Attack,132.0,1.98,3.93,0.6249,0.0,0.0,0.0,0.0,0.0,
+8,Mid-air Attack 4 DMG,ATK,Basic Attack,126.75,1.89,3.77,0.6,0.0,0.0,0.0,0.0,0.0,
+9,True Sight: Capture DMG,ATK,Resonance Skill,409.4,8.0,0.0,1.248,0.0,0.0,0.0,0.0,0.0,
+10,True Sight: Conquest DMG,ATK,Resonance Skill,294.73,4.04,0.0,0.8985,0.0,0.0,0.0,0.0,0.0,
+11,True Sight: Charge DMG,ATK,Resonance Skill,181.7,2.57,0.0,0.4353,0.0,0.0,0.0,0.0,0.0,
+12,Radiance of Fealty DMG,ATK,Resonance Liberation,1212.75,0.0,20.0,10.08,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 20
+13,Obedience of Rules DMG,ATK,Intro Skill,148.34,10.0,10.0,0.5971,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+14,Flaming Sacrifice DMG,ATK,Resonance Skill,654.1,6.61,10.0,3.1141,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10

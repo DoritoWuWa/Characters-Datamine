@@ -1,0 +1,21 @@
+ID,Skill Name,Property,Type,DMG,Resonance Energy,Concerto Energy,Off-Tune,SpecialEnergy1,SpecialEnergy2,SpecialEnergy3,SpecialEnergy4,SpecialEnergy5,Comments
+1,Stage 1 DMG,ATK,Basic Attack,79.53,1.0,2.0,0.32,0.0,0.0,0.0,0.0,0.0,
+2,Stage 2 DMG,ATK,Basic Attack,145.76,1.84,3.68,0.5864,0.0,0.0,0.0,0.0,0.0,
+3,Stage 3 DMG,ATK,Basic Attack,145.14,1.84,3.66,0.584,0.0,0.0,0.0,0.0,0.0,
+4,Heavy Attack DMG,ATK,Heavy Attack,114.36,1.8,3.6,0.5752,0.0,0.0,0.0,0.0,0.0,
+5,Delusive Dive DMG,ATK,Heavy Attack,106.1,1.68,3.34,0.5336,0.0,0.0,0.0,0.0,0.0,
+6,Mid-air Attack DMG,ATK,Basic Attack,104.98,1.65,3.3,0.528,0.0,0.0,0.0,0.0,0.0,
+7,Dodge Counter DMG,ATK,Basic Attack,212.04,3.36,6.68,0.5864,0.0,0.0,0.0,0.0,0.0,
+8,Graceful Step DMG,ATK,Resonance Skill,147.2,1.56,10.0,0.4936,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+9,Flickering Reverie DMG,ATK,Resonance Skill,196.23,1.65,10.0,0.5264,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+10,Jolt DMG,ATK,Basic Attack,198.81,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+11,Flowing Suffocation DMG,ATK,Basic Attack,376.0,0.0,20.0,4.8,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 20
+12,Diffusion DMG,ATK,Basic Attack,305.34,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+13,Ripple DMG,ATK,Intro Skill,169.0,10.0,10.0,1.0112,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+14,Tidal Surge DMG,ATK,Intro Skill,169.0,10.0,10.0,1.064,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+15,Phantom Sting Stage 1 DMG,ATK,Basic Attack,105.99,1.35,2.67,0.4266,0.0,0.0,0.0,0.0,0.0,
+16,Phantom Sting Stage 2 DMG,ATK,Basic Attack,125.86,1.6,3.18,0.5064,0.0,0.0,0.0,0.0,0.0,
+17,Phantom Sting Stage 3 DMG,ATK,Basic Attack,258.48,3.28,6.52,1.04,0.0,0.0,0.0,0.0,0.0,
+18,Abysmal Vortex DMG,ATK,Basic Attack,104.98,1.65,3.3,0.528,0.0,0.0,0.0,0.0,0.0,
+19,Perception Drain DMG,ATK,Basic Attack,1335.98,21.1,12.0,5.7864,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 12
+20,Shadowy Sweep DMG,ATK,Basic Attack,225.27,1.68,3.0,0.4266,0.0,0.0,0.0,0.0,0.0,

@@ -1,0 +1,15 @@
+ID,Skill Name,Property,Type,DMG,Resonance Energy,Concerto Energy,Off-Tune,SpecialEnergy1,SpecialEnergy2,SpecialEnergy3,SpecialEnergy4,SpecialEnergy5,Comments
+1,Stage 1 DMG,ATK,Basic Attack,31.78,0.5,1.6,0.2664,0.0,0.0,0.0,0.0,0.0,
+2,Stage 2 DMG,ATK,Basic Attack,47.72,0.76,2.4,0.4,0.0,0.0,0.0,0.0,0.0,
+3,Stage 3 DMG,ATK,Basic Attack,69.96,1.11,3.54,0.5865,0.0,0.0,0.0,0.0,0.0,
+4,Stage 4 DMG,ATK,Basic Attack,72.72,1.15,3.66,0.6096,0.0,0.0,0.0,0.0,0.0,
+5,Heavy Attack DMG,ATK,Heavy Attack,45.81,0.96,3.08,0.3072,0.0,0.0,0.0,0.0,0.0,
+6,Plunging Attack DMG,ATK,Basic Attack,73.96,1.55,5.0,0.496,0.0,0.0,0.0,0.0,0.0,
+7,Dodge Counter DMG,ATK,Basic Attack,174.96,2.76,8.8,0.88,0.0,0.0,0.0,0.0,0.0,
+8,Dim Star Butterfly DMG,ATK,Resonance Skill,31.31,2.0,22.0,0.105,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 20
+9,End Loop DMG,,Resonance Liberation,0,0,20.0,0,0,0,0,0,0,Extra Concerto: 20
+10,Enlightenment DMG,ATK,Resonance Skill,226.5,10.0,20.0,1.1395,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+11,Discernment DMG,HP,Resonance Liberation,58.92,10.02,20.0,7.3242,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 20
+12,Flare Star Butterfly DMG,ATK,Basic Attack,37.29,0.59,1.0,0.0,0.0,0.0,0.0,0.0,0.0,
+13,Illation DMG,ATK,Heavy Attack,94.85,2.0,6.0,0.636,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 6
+14,Transmutation DMG,ATK,Basic Attack,73.96,1.55,6.0,0.496,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 6

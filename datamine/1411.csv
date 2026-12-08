@@ -1,0 +1,17 @@
+ID,Skill Name,Property,Type,DMG,Resonance Energy,Concerto Energy,Off-Tune,SpecialEnergy1,SpecialEnergy2,SpecialEnergy3,SpecialEnergy4,SpecialEnergy5,Comments
+1,Stage 1 DMG,ATK,Basic Attack,41.76,0.75,2.4,0.24,0.0,0.0,0.0,0.0,0.0,
+2,Stage 2 DMG,ATK,Basic Attack,69.6,1.26,4.0,0.4,0.0,0.0,0.0,0.0,0.0,
+3,Stage 3 DMG,ATK,Basic Attack,164.25,2.98,9.46,0.944,0.0,0.0,0.0,0.0,0.0,
+4,Mid-air Attack DMG,ATK,Basic Attack,116.91,2.1,6.72,0.672,0.0,0.0,0.0,0.0,0.0,
+5,Heavy Attack DMG,ATK,Heavy Attack,165.61,2.09,6.67,0.6664,0.0,0.0,0.0,0.0,0.0,
+6,Dodge Counter DMG,ATK,Heavy Attack,278.36,3.5,11.2,1.12,0.0,0.0,0.0,0.0,0.0,
+7,Through the Groves DMG,ATK,Echo Skill,215.52,15.09,10.0,0.8673,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+8,Undaunted Wayfarer DMG,ATK,Echo Skill,215.53,15.38,10.0,0.4273,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+9,Sundering Strike DMG,ATK,Echo Skill,795.24,0.0,20.0,9.6,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 20
+10,Attack the Must-Defend DMG,ATK,Heavy Attack,238.62,10.0,10.0,0.96,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+11,Thus Spoke the Blade: Inkwash Stage 1 DMG,ATK,Heavy Attack,119.3,1.5,4.8,0.48,0.0,0.0,0.0,0.0,0.0,
+12,Thus Spoke the Blade: Inkwash Stage 2 DMG,ATK,Heavy Attack,185.5,2.34,7.47,0.7464,0.0,0.0,0.0,0.0,0.0,
+13,Thus Spoke the Blade: Inkwash Stage 3 DMG,ATK,Heavy Attack,145.77,3.69,7.07,0.5862,0.0,0.0,0.0,0.0,0.0,
+14,Thus Spoke the Blade: Inkwash Stage 4 DMG,ATK,Heavy Attack,172.37,4.34,8.33,0.6936,0.0,0.0,0.0,0.0,0.0,
+15,Thus Spoke the Blade: To Teach DMG,ATK,Heavy Attack,457.2,7.7,14.75,1.2265,0.0,0.0,0.0,0.0,0.0,
+16,Thus Spoke the Blade: To Sacrifice DMG,ATK,Heavy Attack,217.7,3.65,7.01,0.584,0.0,0.0,0.0,0.0,0.0,

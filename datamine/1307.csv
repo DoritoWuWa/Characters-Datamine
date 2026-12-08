@@ -1,0 +1,16 @@
+ID,Skill Name,Property,Type,DMG,Resonance Energy,Concerto Energy,Off-Tune,SpecialEnergy1,SpecialEnergy2,SpecialEnergy3,SpecialEnergy4,SpecialEnergy5,Comments
+1,Stage 1 DMG,ATK,Basic Attack,41.46,1.06,3.34,0.3336,0.0,0.0,0.0,0.0,0.0,
+2,Stage 2 DMG,ATK,Basic Attack,66.9,1.7,5.4,0.5384,0.0,0.0,0.0,0.0,0.0,
+3,Stage 3 DMG,ATK,Basic Attack,47.02,1.2,3.8,0.3784,0.0,0.0,0.0,0.0,0.0,
+4,Stage 4 DMG,ATK,Basic Attack,93.64,2.36,7.54,0.7536,0.0,0.0,0.0,0.0,0.0,
+5,Mid-air Attack DMG,ATK,Basic Attack,73.96,1.24,4.96,0.496,0.0,0.0,0.0,0.0,0.0,
+6,Dodge Counter DMG,ATK,Basic Attack,47.02,1.2,3.8,0.3784,0.0,0.0,0.0,0.0,0.0,
+7,Heavy Attack - Mountain Over Thunder DMG,ATK,Heavy Attack,178.93,3.0,15.0,0.8,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 15
+8,Heavy Attack - Thunder Over Mountain DMG,ATK,Heavy Attack,89.47,3.0,15.0,0.8,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 15
+9,Thunder Talisman DMG,ATK,Resonance Skill,58.4,7.5,0.0,0.3916,0.0,0.0,0.0,0.0,0.0,
+10,Pull-in Effect Continuous DMG,ATK,Resonance Skill,58.4,7.5,0.0,0.392,0.0,0.0,0.0,0.0,0.0,
+11,In Shadow Thunder Stirs DMG,,Resonance Skill,0,0,23.0,0,0,0,0,0,0,Extra Concerto: 23
+12,Flashing Thunder Spell DMG,ATK,Resonance Liberation,357.86,0.0,20.0,3.6,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 20
+13,Summon and Smite DMG,ATK,Intro Skill,131.1,0.0,10.0,0.8792,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+14,Flashing Thunder Spell - Harmony DMG,ATK,Resonance Liberation,536.79,0.0,0.0,7.2,0.0,0.0,0.0,0.0,0.0,
+15,Five Thunders Spell Array Continuous DMG,ATK,Resonance Liberation,19.89,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,

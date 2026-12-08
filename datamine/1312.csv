@@ -1,0 +1,23 @@
+ID,Skill Name,Property,Type,DMG,Resonance Energy,Concerto Energy,Off-Tune,SpecialEnergy1,SpecialEnergy2,SpecialEnergy3,SpecialEnergy4,SpecialEnergy5,Comments
+1,Basic Attack Stage 1 DMG,ATK,Basic Attack,31.55,1.91,1.59,0.3174,120.0,0.0,0.0,0.0,0.0,
+2,Basic Attack Stage 2 DMG,ATK,Basic Attack,62.92,3.8,3.19,0.6331,160.0,0.0,0.0,0.0,0.0,
+3,Basic Attack Stage 3 DMG,ATK,Basic Attack,110.05,6.65,5.55,1.107,180.0,0.0,0.0,0.0,0.0,
+4,Basic Attack - Unfurled Canopy Stage 1 DMG,ATK,Basic Attack,130.84,3.16,2.64,0.7899,120.0,0.0,0.0,0.0,0.0,
+5,Basic Attack - Unfurled Canopy Stage 2 DMG,ATK,Basic Attack,228.82,5.56,4.62,1.3811,161.0,0.0,0.0,0.0,0.0,
+6,Basic Attack - Unfurled Canopy Stage 3 DMG,ATK,Basic Attack,234.56,5.68,4.72,1.416,180.0,0.0,0.0,0.0,0.0,
+7,Basic Attack - Unfurled Canopy Stage 4 DMG,ATK,Basic Attack,357.51,8.66,7.2,2.1582,180.0,0.0,0.0,0.0,0.0,
+8,Dodge Counter DMG,ATK,Basic Attack,110.64,6.68,5.59,1.1131,160.0,0.0,0.0,0.0,0.0,
+9,Dodge Counter - Unfurled Canopy DMG,ATK,Basic Attack,348.1,8.44,7.02,1.4009,161.0,0.0,0.0,0.0,0.0,
+10,Plunging Attack DMG,ATK,Basic Attack,84.2,5.09,4.24,0.847,0.0,0.0,0.0,0.0,0.0,
+11,Basic Attack - Unfurled Canopy: Whirling Thunder Stage 1 DMG,ATK,Basic Attack,293.28,7.09,5.92,1.7701,181.0,0.0,0.0,0.0,0.0,
+12,Basic Attack - Unfurled Canopy: Whirling Thunder Stage 2 DMG,ATK,Basic Attack,283.45,6.85,5.75,1.711,180.0,0.0,0.0,0.0,0.0,
+13,Resonance Skill - Furled Canopy: Rift Cleaver DMG,ATK,Resonance Skill,106.61,3.68,3.07,0.6128,0.0,0.0,0.0,0.0,0.0,
+14,Resonance Skill - Unfurled Canopy: Crimson Gleam DMG,ATK,Resonance Skill,157.51,5.45,4.54,0.9057,160.0,0.0,0.0,0.0,0.0,
+15,Resonance Liberation - Umbral Canopy: Miasma Lock DMG,ATK,Resonance Liberation,695.88,0.0,20.0,8.4,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 20
+16,"Resonance Liberation - Blight Rain, Miasmic Thunder DMG",ATK,Resonance Liberation,59.65,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+17,Intro Skill - Furled Canopy: Flash Rift DMG,ATK,Basic Attack,369.66,10.0,10.0,1.8596,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+18,Intro Skill - Unfurled Canopy: Thunder Rending DMG,ATK,Basic Attack,525.73,10.0,10.0,1.7629,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+19,Intro Skill - Furled Canopy: Sealed Delusion (Unison) DMG,ATK,Basic Attack,369.66,10.0,10.0,1.8596,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+20,Intro Skill - Unfurled Canopy: Whirling Thunder (Unison) DMG,ATK,Basic Attack,525.73,10.0,10.0,1.7629,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+21,Resonance Skill - Furled Canopy: Sealed Delusion DMG,ATK,Basic Attack,251.12,8.7,7.26,1.4438,0.0,0.0,0.0,0.0,0.0,
+22,Resonance Skill - Unfurled Canopy: Unforsaken Mind DMG,ATK,Basic Attack,152.67,0.0,0.0,0.8776,0.0,0.0,0.0,0.0,0.0,

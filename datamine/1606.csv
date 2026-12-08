@@ -1,0 +1,14 @@
+ID,Skill Name,Property,Type,DMG,Resonance Energy,Concerto Energy,Off-Tune,SpecialEnergy1,SpecialEnergy2,SpecialEnergy3,SpecialEnergy4,SpecialEnergy5,Comments
+1,Stage 1 DMG,ATK,Basic Attack,73.18,1.09,3.47,0.3464,19.0,0.0,0.0,0.0,0.0,
+2,Stage 2 DMG,ATK,Basic Attack,114.42,1.71,5.43,0.5418,33.0,0.0,0.0,0.0,0.0,
+3,Stage 3 DMG,ATK,Basic Attack,169.0,2.5,8.0,0.8,49.0,0.0,0.0,0.0,0.0,
+4,Stage 4 DMG,ATK,Basic Attack,208.38,3.1,9.88,0.9864,100.0,0.0,0.0,0.0,0.0,
+5,Heavy Attack DMG,ATK,Heavy Attack,168.99,2.5,8.0,0.8,100.0,0.0,0.0,0.0,0.0,
+6,Mid-air Attack DMG,ATK,Basic Attack,104.78,1.55,4.96,0.496,38.0,0.0,0.0,0.0,0.0,
+7,Dodge Counter DMG,ATK,Basic Attack,206.7,1.56,5.01,0.4986,39.0,0.0,0.0,0.0,0.0,
+8,Acrobatic Trick DMG,ATK,Resonance Skill,491.76,14.0,20.0,1.0992,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 20
+9,Commedia Improvviso! DMG,ATK,Heavy Attack,835.02,0.0,20.0,9.6,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 20
+10,"Pero, Help DMG",ATK,Intro Skill,168.99,10.0,10.0,1.0824,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+11,Stage 1 DMG,ATK,Heavy Attack,322.08,8.0,10.0,0.72,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+12,Stage 2 DMG,ATK,Heavy Attack,339.97,8.0,16.0,0.76,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 16
+13,Stage 3 DMG,ATK,Heavy Attack,357.86,8.0,25.0,0.8,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 25

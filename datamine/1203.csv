@@ -1,0 +1,21 @@
+ID,Skill Name,Property,Type,DMG,Resonance Energy,Concerto Energy,Off-Tune,SpecialEnergy1,SpecialEnergy2,SpecialEnergy3,SpecialEnergy4,SpecialEnergy5,Comments
+1,Stage 1 DMG,ATK,Basic Attack,55.66,0.7,1.4,0.336,3.0,0.0,0.0,0.0,0.0,
+2,Stage 2 DMG,ATK,Basic Attack,66.2,0.83,1.66,0.3996,5.0,0.0,0.0,0.0,0.0,
+3,Stage 3 DMG,ATK,Basic Attack,132.6,1.66,3.32,0.8004,6.0,0.0,0.0,0.0,0.0,
+4,Stage 4 DMG,ATK,Basic Attack,153.08,1.92,3.84,0.924,4.0,0.0,0.0,0.0,0.0,
+5,Woolies Damage,ATK,Basic Attack,238.57,3.0,6.0,1.44,25.0,0.0,0.0,0.0,0.0,
+6,Heavy Attack DMG,ATK,Heavy Attack,187.08,2.35,4.7,1.1292,5.0,0.0,0.0,0.0,0.0,
+7,Dodge Counter DMG,ATK,Basic Attack,251.88,3.16,3.32,0.8004,6.0,0.0,0.0,0.0,0.0,
+8,Flaming Woolies Damage,ATK,Resonance Skill,612.88,15.28,15.0,2.56,32.0,0.0,0.0,0.0,0.0,Extra Concerto: 15
+9,Energetic Welcome Damage,ATK,Resonance Skill,339.16,0.75,6.51,0.9072,30.0,0.0,0.0,0.0,0.0,Extra Concerto: 5
+10,Cosmos: Frolicking Stage 1 DMG,ATK,Basic Attack,180.36,1.32,2.66,0.6396,8.0,0.0,0.0,0.0,0.0,
+11,Cosmos: Frolicking Stage 2 DMG,ATK,Basic Attack,169.2,1.23,2.49,0.6,12.0,0.0,0.0,0.0,0.0,
+12,Cosmos: Frolicking Stage 3 DMG,ATK,Basic Attack,263.96,1.92,3.88,0.936,16.0,0.0,0.0,0.0,0.0,
+13,Stage 4 DMG,ATK,Basic Attack,582.03,4.29,8.58,2.064,27.0,0.0,0.0,0.0,0.0,
+14,Cosmos: Heavy Attack DMG,ATK,Heavy Attack,217.58,1.6,3.21,0.7716,9.0,0.0,0.0,0.0,0.0,
+15,Cosmos Rampage Damage,ATK,Resonance Skill,253.28,6.56,8.0,0.6168,28.0,0.0,0.0,0.0,0.0,
+16,Cosmos: Dodge Counter DMG,ATK,Basic Attack,263.96,1.92,3.88,0.936,16.0,0.0,0.0,0.0,0.0,
+17,Cosmos Rave DMG,,Resonance Liberation,0,0,20.0,0,0,0,0,0,0,Extra Concerto: 20
+18,Woolies Helpers DMG,ATK,Intro Skill,198.81,10.0,10.0,1.5132,40.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+19,Cloudy Frenzy Damage,ATK,Resonance Liberation,334.0,10.0,10.0,4.032,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+20,Cosmos Rupture Damage,ATK,Resonance Liberation,773.73,0.0,10.0,4.6709,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10

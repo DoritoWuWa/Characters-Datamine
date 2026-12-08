@@ -1,0 +1,15 @@
+ID,Skill Name,Property,Type,DMG,Resonance Energy,Concerto Energy,Off-Tune,SpecialEnergy1,SpecialEnergy2,SpecialEnergy3,SpecialEnergy4,SpecialEnergy5,Comments
+1,Stage 1 DMG,ATK,Basic Attack,28.81,0.6,2.0,0.3144,0.0,0.0,0.0,0.0,0.0,
+2,Stage 2 DMG,ATK,Basic Attack,67.64,1.5,5.0,0.6152,0.0,0.0,0.0,0.0,0.0,
+3,Stage 3 DMG,ATK,Basic Attack,97.93,2.45,7.0,0.7147,0.0,0.0,0.0,0.0,0.0,
+4,Stage 4 DMG,ATK,Basic Attack,75.16,1.5,6.0,0.4976,0.0,0.0,0.0,0.0,0.0,
+5,Heavy Attack DMG,ATK,Heavy Attack,59.66,1.8,4.5,0.9392,0.0,0.0,0.0,0.0,0.0,
+6,Mid-air Attack DMG,ATK,Basic Attack,123.27,0.51,5.0,0.496,0.0,0.0,0.0,0.0,0.0,
+7,Dodge Counter DMG,ATK,Basic Attack,169.54,3.99,7.0,1.1746,0.0,0.0,0.0,0.0,0.0,
+8,Magnetic Roar Damage,ATK,Resonance Skill,178.95,15.0,10.0,0.6666,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+9,Lightning Execution Damage,ATK,Resonance Skill,357.88,15.0,15.0,0.5328,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 15
+10,Electromagnetic Blast Damage,ATK,Resonance Skill,19.89,0.0,10.0,0.0,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 5
+11,Thundering Wrath DMG,ATK,Resonance Liberation,815.92,0.0,20.0,3.6001,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 20
+12,Raging Storm DMG,ATK,Intro Skill,143.2,2.0,10.0,0.952,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+13,Chameleon Cipher Damage,ATK,Heavy Attack,357.86,10.0,20.0,5.2,0.0,0.0,0.0,0.0,0.0,
+14,Judgment Strike Damage,ATK,Resonance Skill,78.64,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,

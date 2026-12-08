@@ -1,0 +1,21 @@
+ID,Skill Name,Property,Type,DMG,Resonance Energy,Concerto Energy,Off-Tune,SpecialEnergy1,SpecialEnergy2,SpecialEnergy3,SpecialEnergy4,SpecialEnergy5,Comments
+1,Basic Attack - Stringblade Stage 1 DMG,ATK,Basic Attack,60.26,1.1,2.18,0.3464,1948.0,0.0,0.0,0.0,0.0,
+2,Basic Attack - Stringblade Stage 2 DMG,ATK,Basic Attack,74.18,1.34,2.68,0.4264,0.0,1424.0,0.0,0.0,0.0,
+3,Basic Attack - Stringblade Stage 3 DMG,ATK,Basic Attack,97.44,1.76,3.52,0.56,0.0,1872.0,0.0,0.0,0.0,
+4,Basic Attack - Stringblade Stage 4 DMG,ATK,Basic Attack,108.45,1.96,3.92,0.6234,3507.0,0.0,0.0,0.0,0.0,
+5,Heavy Attack - Stringblade DMG,ATK,Heavy Attack,438.41,5.31,10.53,1.68,0.0,0.0,0.0,0.0,0.0,
+6,Mid-air Attack - Stringblade Stage 1 DMG,ATK,Basic Attack,90.48,1.63,3.25,0.52,0.0,1737.0,0.0,0.0,0.0,
+7,Mid-air Attack - Stringblade Stage 2 DMG,ATK,Basic Attack,89.79,1.63,3.24,0.516,0.0,1724.0,0.0,0.0,0.0,
+8,Mid-air Attack - Stringblade Stage 3 DMG,ATK,Basic Attack,139.21,2.5,5.0,0.8,0.0,2673.0,0.0,0.0,0.0,
+9,Plunging Attack DMG,ATK,Basic Attack,86.29,1.55,3.1,0.496,0.0,0.0,0.0,0.0,0.0,
+10,Dodge Counter - Stringblade DMG,ATK,Basic Attack,180.92,3.28,6.52,1.04,0.0,3472.0,0.0,0.0,0.0,
+11,Severing Note: Judgement DMG,ATK,Resonance Skill,139.18,2.51,5.0,0.8,0.0,0.0,0.0,0.0,0.0,
+12,Severing Note: Ascendant DMG,ATK,Resonance Skill,94.66,1.71,3.4,0.544,0.0,1817.0,0.0,0.0,0.0,
+13,Billows Beneath Heaven DMG,ATK,Resonance Liberation,1670.11,0.0,20.0,0.8,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 20
+14,Tonality Shift DMG,ATK,Intro Skill,132.63,10.0,10.0,0.7626,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+15,Basic Attack - Ephemeral Transcendence Stage 1 DMG,ATK,Basic Attack,89.79,1.63,3.24,0.516,0.0,0.0,0.0,0.0,0.0,
+16,Basic Attack - Ephemeral Transcendence Stage 2 DMG,ATK,Basic Attack,115.55,2.1,4.15,0.664,0.0,0.0,0.0,0.0,0.0,
+17,Basic Attack - Ephemeral Transcendence Stage 3 DMG,ATK,Basic Attack,125.28,2.28,4.51,0.72,0.0,0.0,0.0,0.0,0.0,
+18,Basic Attack - Ephemeral Transcendence Stage 4 DMG,ATK,Basic Attack,180.96,3.27,6.5,1.04,0.0,0.0,0.0,0.0,0.0,
+19,Dodge Counter - Ephemeral Transcendence DMG,ATK,Basic Attack,264.46,4.77,9.5,1.52,0.0,0.0,0.0,0.0,0.0,
+20,Heaven's Reckoning: Ephemeral Transcendence DMG,ATK,Heavy Attack,695.9,23.0,25.0,0.8,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 25

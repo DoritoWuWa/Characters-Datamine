@@ -1,0 +1,16 @@
+ID,Skill Name,Property,Type,DMG,Resonance Energy,Concerto Energy,Off-Tune,SpecialEnergy1,SpecialEnergy2,SpecialEnergy3,SpecialEnergy4,SpecialEnergy5,Comments
+1,Stage 1 DMG,ATK,Basic Attack,48.71,0.87,2.0,0.28,0.0,0.0,0.0,0.0,0.0,
+2,Stage 2 DMG,ATK,Basic Attack,73.76,1.32,4.0,0.424,0.0,0.0,0.0,0.0,0.0,
+3,Stage 3 DMG,ATK,Basic Attack,86.32,1.52,8.0,0.496,0.0,0.0,0.0,0.0,0.0,
+4,Stage 4 DMG,ATK,Basic Attack,79.34,1.42,8.0,0.456,0.0,0.0,0.0,0.0,0.0,
+5,Stage 5 DMG,ATK,Basic Attack,233.81,4.2,10.0,1.344,0.0,0.0,0.0,0.0,0.0,
+6,Heavy Attack DMG,ATK,Heavy Attack,111.35,2.0,8.0,0.8,0.0,0.0,0.0,0.0,0.0,
+7,Mid-air Attack DMG,ATK,Basic Attack,86.29,0.51,1.0,0.952,0.0,0.0,0.0,0.0,0.0,
+8,Dodge Counter DMG,ATK,Heavy Attack,167.01,3.0,6.0,0.96,0.0,0.0,0.0,0.0,0.0,
+9,Eternal Frost DMG,ATK,Resonance Skill,359.85,10.0,15.0,0.8,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 15
+10,Glacial Gaze DMG,ATK,Resonance Liberation,809.48,0.0,20.0,6.144,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 20
+11,Freezing Thorns DMG,ATK,Intro Skill,139.17,10.0,10.0,0.7304,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+12,Detonate Damage,ATK,Heavy Attack,372.58,4.68,15.0,1.4992,0.0,0.0,0.0,0.0,0.0,
+13,Glacier Burst Damage,ATK,Resonance Skill,139.17,7.0,15.0,0.0,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 15
+14,Ice Prism Burst Damage,ATK,Resonance Skill,79.53,7.0,15.0,0.0,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 15
+15,Ice Thorn Burst Damage,ATK,Resonance Skill,59.65,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,

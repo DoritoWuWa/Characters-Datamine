@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+ENV/
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Secrets and local environment
+.env
+.env.*
+
+# Editors and OS
+.idea/
+.vscode/
+.cursor/
+*.swp
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.log
+
+# Personal team rotations. A public file's name ends with standard.json.
+# Standard_Rotations.md is plain text and stays in the repo.
+team_rotation/*.json
+!team_rotation/*standard.json

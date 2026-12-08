@@ -1,0 +1,18 @@
+ID,Skill Name,Property,Type,DMG,Resonance Energy,Concerto Energy,Off-Tune,SpecialEnergy1,SpecialEnergy2,SpecialEnergy3,SpecialEnergy4,SpecialEnergy5,Comments
+1,Stage 1 DMG,ATK,Basic Attack,29.53,1.0,1.99,0.3184,0.0,0.0,0.0,0.0,0.0,
+2,Stage 2 DMG,ATK,Basic Attack,49.71,1.34,2.67,0.4267,0.0,0.0,0.0,0.0,0.0,
+3,Stage 3 DMG,ATK,Basic Attack,113.92,2.96,5.84,0.9312,0.0,0.0,0.0,0.0,0.0,
+4,Heavy Attack DMG,ATK,Heavy Attack,165.4,2.8,5.56,0.8872,0.0,0.0,0.0,0.0,0.0,
+5,Mid-air Attack DMG,ATK,Basic Attack,92.46,3.0,6.0,0.96,0.0,0.0,0.0,0.0,0.0,
+6,Dodge Counter DMG,ATK,Basic Attack,172.64,4.48,8.88,1.4112,0.0,0.0,0.0,0.0,0.0,
+7,Chamuel's Star: Dodge Counter DMG,ATK,Basic Attack,263.04,4.44,8.82,1.4112,0.0,0.0,0.0,0.0,0.0,
+8,To Where Light Shines DMG,ATK,Resonance Skill,125.26,1.14,2.28,0.672,0.0,0.0,0.0,0.0,0.0,
+9,Ring of Mirrors: Refracted Holy Light DMG,ATK,Basic Attack,29.84,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+10,Chamuel's Star: Stage 1 DMG,ATK,Basic Attack,59.35,1.0,1.99,0.3184,0.0,0.0,0.0,0.0,0.0,
+11,Chamuel's Star: Stage 2 DMG,ATK,Basic Attack,79.54,1.34,2.68,0.4268,0.0,0.0,0.0,0.0,0.0,
+12,Chamuel's Star: Stage 3 DMG,ATK,Basic Attack,173.58,2.94,5.82,0.9312,0.0,0.0,0.0,0.0,0.0,
+13,Dawn of Enlightenment DMG,ATK,Resonance Liberation,401.6,0.0,20.0,4.8,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 20
+14,Golden Grace DMG,ATK,Intro Skill,198.81,10.0,10.0,0.8,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+15,Heavy Attack: Starflash DMG,ATK,Heavy Attack,248.07,4.59,4.14,1.9401,0.0,0.0,0.0,0.0,0.0,
+16,Absolution Litany DMG,ATK,Heavy Attack,638.19,10.0,10.0,3.2872,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+17,Utter Confession DMG,ATK,Resonance Skill,187.88,18.0,40.0,2.472,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 40

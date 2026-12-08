@@ -1,0 +1,16 @@
+ID,Skill Name,Property,Type,DMG,Resonance Energy,Concerto Energy,Off-Tune,SpecialEnergy1,SpecialEnergy2,SpecialEnergy3,SpecialEnergy4,SpecialEnergy5,Comments
+1,Stage 1 DMG,ATK,Basic Attack,47.38,1.03,3.28,0.328,1000.0,0.0,0.0,0.0,0.0,
+2,Stage 2 DMG,ATK,Basic Attack,91.17,1.99,6.32,0.6313,2200.0,0.0,0.0,0.0,0.0,
+3,Stage 3 DMG,ATK,Basic Attack,84.58,1.84,5.87,0.5857,2600.0,0.0,0.0,0.0,0.0,
+4,Stage 4 DMG,ATK,Basic Attack,116.35,2.52,8.06,0.8056,4200.0,0.0,0.0,0.0,0.0,
+5,Heavy Attack: Frostfall DMG,ATK,Heavy Attack,86.7,0.0,4.8,0.48,0.0,0.0,0.0,0.0,0.0,
+6,Mid-air Attack DMG,ATK,Basic Attack,123.27,0.52,1.0,0.496,0.0,0.0,0.0,0.0,0.0,
+7,Dodge Counter DMG,ATK,Basic Attack,173.34,3.0,9.6,0.96,0.0,0.0,0.0,0.0,0.0,
+8,Scroll Divination DMG,ATK,Resonance Skill,156.46,8.0,10.0,0.6664,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+9,Chime DMG,ATK,Resonance Skill,293.22,5.0,10.0,1.12,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+10,Ding DMG,ATK,Resonance Skill,285.7,5.0,10.0,1.064,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+11,Ruyi DMG,ATK,Resonance Skill,304.45,5.0,10.0,1.072,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+12,Mask DMG,ATK,Resonance Skill,147.34,5.01,10.0,0.6671,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+13,Fortune's Favor DMG,ATK,Resonance Liberation,327.19,0.0,20.0,9.6,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 20
+14,Scroll of Wonders DMG,ATK,Intro Skill,198.82,10.0,10.0,0.9073,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+15,Poetic Essence Skill DMG,ATK,Resonance Skill,372.1,10.0,20.0,0.4,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 20

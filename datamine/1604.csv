@@ -1,0 +1,23 @@
+ID,Skill Name,Property,Type,DMG,Resonance Energy,Concerto Energy,Off-Tune,SpecialEnergy1,SpecialEnergy2,SpecialEnergy3,SpecialEnergy4,SpecialEnergy5,Comments
+1,Stage 1 DMG,ATK,Basic Attack,56.67,0.6,0.74,0.24,3.0,0.0,0.0,0.0,0.0,
+2,Stage 2 DMG,ATK,Basic Attack,113.34,1.2,1.48,0.48,6.0,0.0,0.0,0.0,0.0,
+3,Stage 3 DMG,ATK,Basic Attack,85.0,0.9,1.11,0.28,4.0,0.0,0.0,0.0,0.0,
+4,Stage 4 DMG,ATK,Basic Attack,120.9,1.26,1.56,0.5121,9.0,0.0,0.0,0.0,0.0,
+5,Stage 5 DMG,ATK,Basic Attack,188.88,2.0,2.48,0.8,10.0,0.0,0.0,0.0,0.0,
+6,Heavy Attack DMG,ATK,Heavy Attack,95.43,0.96,1.19,0.536,5.0,0.0,0.0,0.0,0.0,
+7,Mid-air Attack DMG,ATK,Basic Attack,117.1,0.41,1.0,0.96,9.0,0.0,0.0,0.0,0.0,
+8,Dodge Counter DMG,ATK,Basic Attack,179.43,1.9,0.86,0.464,8.0,0.0,0.0,0.0,0.0,
+9,Wingblade DMG,ATK,Resonance Skill,572.58,12.0,15.0,0.864,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 15
+10,Deadening Abyss DMG,ATK,Resonance Liberation,1520.9,0.0,20.0,5.376,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 20
+11,Instant of Annihilation DMG,ATK,Intro Skill,198.81,10.0,10.0,0.1867,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+12,Devastation Damage,ATK,Heavy Attack,228.14,1.7,0.0,5.632,0.0,0.0,0.0,0.0,0.0,
+13,Umbra: Basic Attack Stage 1 DMG,ATK,Basic Attack,56.37,0.42,0.72,0.144,0.0,0.0,0.0,0.0,0.0,
+14,Umbra: Basic Attack Stage 2 DMG,ATK,Basic Attack,93.94,0.7,1.2,0.256,0.0,0.0,0.0,0.0,0.0,
+15,Umbra: Basic Attack Stage 3 DMG,ATK,Basic Attack,155.67,1.16,1.98,0.448,0.0,0.0,0.0,0.0,0.0,
+16,Umbra: Basic Attack Stage 4 DMG,ATK,Basic Attack,222.78,1.64,2.83,1.328,0.0,0.0,0.0,0.0,0.0,
+17,Umbra: Basic Attack Stage 5 DMG,ATK,Basic Attack,228.15,1.69,2.89,1.68,0.0,0.0,0.0,0.0,0.0,
+18,Umbra: Heavy Attack DMG,ATK,Heavy Attack,128.83,0.96,1.64,0.64,0.0,0.0,0.0,0.0,0.0,
+19,Umbra: Thwackblade Damage,ATK,Heavy Attack,166.45,1.24,2.12,0.8704,0.0,0.0,0.0,0.0,0.0,
+20,Umbra: Plunging Attack DMG,ATK,Basic Attack,123.27,0.41,1.0,0.96,0.0,0.0,0.0,0.0,0.0,
+21,Umbra: Dodge Counter DMG,ATK,Basic Attack,316.71,2.36,1.98,0.464,0.0,0.0,0.0,0.0,0.0,
+22,Umbra: Lifetaker Damage,ATK,Resonance Skill,592.5,8.0,0.0,1.1664,0.0,0.0,0.0,0.0,0.0,
