@@ -1,6 +1,6 @@
 # Wuthering Waves Energy Regen Calculator
 
-Skill tables for [encore.moe](https://encore.moe/?lang=en) characters, and the Energy Regen each member of a 3-person team needs to cast Resonance Liberation once per rotation.
+Skill tables for [encore.moe](https://encore.moe/?lang=en) characters, and the Energy Regen each member of a team needs to cast Resonance Liberation once per rotation.
 
 [English](#english) · [Tiếng Việt](#tieng-viet)
 
@@ -8,7 +8,7 @@ Skill tables for [encore.moe](https://encore.moe/?lang=en) characters, and the E
 
 ## English
 
-### What you type
+### How to use
 
 Run the calculator from this folder:
 
@@ -19,8 +19,8 @@ python wuwa_er_calculator.py
 It asks for three characters. For each one it asks for three things. The Resonance Liberation cost is already stored in `re_requirements.json`, and the script prints it before asking for the rotation.
 
 1. **Character ID.** The number in the character's encore.moe URL. [Sanhua](https://encore.moe/character/1102?lang=en) is `1102`. The same number is the CSV name: `datamine/1102.csv`.
-2. **Rotation.** The skill numbers from that CSV, in the order the character uses those skills. Separate them with spaces or commas. `1 2 9` and `1,2,9` are the same. Use a number again when the character uses that skill again.
-3. **Echo Skill RE.** The Resonance Energy of the main-slot Echo Skill, if this character casts it. Press Enter, or type `0`, when they do not.
+2. **Rotation.** The skill numbers from that CSV in the `ID` column. Separate them with spaces or commas. `1 2 9` and `1,2,9` are the same. Use a number again when the character uses that skill again. Ordering is for convenience, not necessary.
+3. **Echo Skill RE.** The Resonance Energy of the main-slot Echo Skill, if this character casts it. Press Enter, or type `0` if the character doesn't cast Echo Skill. 
 
 After the third character, it asks for a filename and saves the team in `team_rotation/`. Type `sanhua_lingyang_mortefi_standard` and the file becomes `team_rotation/sanhua_lingyang_mortefi_standard.json`. The `.json` is optional.
 
@@ -167,7 +167,7 @@ The skill numbers in a saved rotation point at rows in the CSV. Regenerating a C
 
 ## Tiếng Việt
 
-### Bạn sẽ nhập gì
+### Cách sử dụng
 
 Chạy calculator trong thư mục này:
 
@@ -175,11 +175,11 @@ Chạy calculator trong thư mục này:
 python wuwa_er_calculator.py
 ```
 
-Script hỏi lần lượt 3 nhân vật. Với mỗi người nó hỏi 3 thứ. Chi phí Giải Phóng Cộng Hưởng (Resonance Liberation) đã nằm trong `re_requirements.json`, và script in ra trước khi hỏi rotation.
+Script chỉ hoạt động với 3 nhân vật. Mỗi nhân vật cần 3 thông tin. Năng lượng cần để sử dụng Giải Phóng Cộng Hưởng (Resonance Liberation) đã nằm trong `re_requirements.json`, và script in ra trước khi hỏi rotation.
 
 1. **Character ID.** Số trong URL encore.moe của nhân vật. [Sanhua](https://encore.moe/character/1102?lang=en) là `1102`. Đúng số đó là tên file CSV: `datamine/1102.csv`.
-2. **Rotation.** Số skill trong CSV đó, theo đúng thứ tự nhân vật dùng skill. Cách nhau bằng dấu cách hoặc dấu phẩy. `1 2 9` và `1,2,9` là một. Skill dùng hai lần thì gõ số đó hai lần.
-3. **Echo Skill RE.** Năng lượng Cộng hưởng của kỹ năng Echo ở slot chính, nếu nhân vật này có cast Echo. Không cast thì Enter, hoặc gõ `0`.
+2. **Rotation.** Số skill (cột `ID`) trong CSV đó, Cách nhau bằng dấu cách hoặc dấu phẩy. `1 2 9` và `1,2,9` là một. Skill dùng hai lần thì gõ số đó hai lần. Thứ tự ko quan trọng, chủ yếu là cho tiện và dễ đọc.
+3. **Echo Skill RE.** Năng lượng Cộng hưởng của kỹ năng Echo ở vị trí đầu tiên, nếu nhân vật này có sử dụng Echo. Không dùng thì Enter, hoặc gõ `0`.
 
 Hết nhân vật thứ ba, script hỏi tên file và lưu đội trong `team_rotation/`. Gõ `sanhua_lingyang_mortefi_standard` thì file là `team_rotation/sanhua_lingyang_mortefi_standard.json`. Không gõ `.json` cũng được.
 
@@ -216,7 +216,7 @@ Mỗi người một danh sách riêng. Đổi thứ tự nhập 3 nhân vật t
 
 ### Ví dụ
 
-Đây là mẫu ngắn để thấy cách gõ. Vài hit này chỉ là một phần của rotation, nên % Energy Regen ra rất cao. Liệt kê đủ hit nhân vật thực sự dùng thì phần trăm sẽ hạ xuống.
+**Lưu ý**: Ví dụ chỉ để tham khảo, nên rotation rất ngắn và yêu cầu nạp cao. Yêu cầu nạp thực tế thấp hơn nhiều.
 
 | Nhân vật | ID | Chuỗi bạn gõ | Skill |
 |---|---:|---|---|
