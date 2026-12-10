@@ -12,6 +12,9 @@ ENV/
 dist/
 build/
 
+# Grok context
+AGENTS.md
+
 # Secrets and local environment
 .env
 .env.*
