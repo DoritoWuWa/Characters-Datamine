@@ -10,12 +10,14 @@ ID,Skill Name,Property,Type,DMG,Resonance Energy,Concerto Energy,Off-Tune,Specia
 9,Mid-air Attack Stage 1: Flip DMG,ATK,Basic Attack,92.95,1.38,2.75,0.44,0.0,0.0,0.0,0.0,0.0,
 10,Mid-air Attack Stage 2 DMG,ATK,Basic Attack,169.84,2.52,5.04,0.804,0.0,0.0,0.0,0.0,0.0,
 11,Mid-air Attack Stage 2: Charged Attack DMG,ATK,Basic Attack,197.22,2.94,5.88,0.9336,0.0,0.0,0.0,0.0,0.0,
-12,Mid-air Attack Stage 3 DMG,ATK,Basic Attack,169.02,2.52,5.04,0.7998,0.0,0.0,0.0,0.0,0.0,
-13,Mid-air Attack Stage 4 DMG,ATK,Basic Attack,253.85,3.78,7.55,1.2017,0.0,0.0,0.0,0.0,0.0,
-14,Dodge Counter DMG,ATK,Basic Attack,228.17,3.41,6.77,1.08,0.0,0.0,0.0,0.0,0.0,
-15,Mid-air Attack Stage 1 Slash DMG,ATK,Basic Attack,84.51,1.26,2.52,0.3999,0.0,0.0,0.0,0.0,0.0,
-16,Anchors Aweigh! DMG,ATK,Resonance Skill,333.92,7.18,10.0,1.016,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
-17,Plunging Attack DMG,ATK,Basic Attack,104.78,1.55,3.1,0.496,0.0,0.0,0.0,0.0,0.0,
-18,To the Horizon DMG,ATK,Resonance Liberation,680.45,0.0,20.0,4.8,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 20
-19,Applaud for Me! DMG,ATK,Intro Skill,253.49,0.0,10.0,1.2,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
-20,Returned from Ashes DMG,ATK,Basic Attack,1888.71,30.0,50.0,6.32,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 20
+12,Mid-air Attack Stage 2: Flip DMG,ATK,Basic Attack,92.95,1.38,2.75,0.44,0.0,0.0,0.0,0.0,0.0,
+13,Mid-air Attack Stage 3 DMG,ATK,Basic Attack,169.02,2.52,5.04,0.7998,0.0,0.0,0.0,0.0,0.0,
+14,Mid-air Attack Stage 3: Flip DMG,ATK,Basic Attack,92.95,1.38,2.75,0.44,0.0,0.0,0.0,0.0,0.0,
+15,Mid-air Attack Stage 4 DMG,ATK,Basic Attack,253.85,3.78,7.55,1.2017,0.0,0.0,0.0,0.0,0.0,
+16,Dodge Counter DMG,ATK,Basic Attack,228.17,3.41,6.77,1.08,0.0,0.0,0.0,0.0,0.0,
+17,Mid-air Attack Stage 1 Slash DMG,ATK,Basic Attack,84.51,1.26,2.52,0.3999,0.0,0.0,0.0,0.0,0.0,
+18,Anchors Aweigh! DMG,ATK,Resonance Skill,333.92,7.18,10.0,1.016,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+19,Plunging Attack DMG,ATK,Basic Attack,104.78,1.55,3.1,0.496,0.0,0.0,0.0,0.0,0.0,
+20,To the Horizon DMG,ATK,Resonance Liberation,680.45,0.0,20.0,4.8,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 20
+21,Applaud for Me! DMG,ATK,Intro Skill,253.49,0.0,10.0,1.2,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+22,Returned from Ashes DMG,ATK,Basic Attack,1888.71,30.0,50.0,6.32,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 20

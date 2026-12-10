@@ -6,11 +6,12 @@ ID,Skill Name,Property,Type,DMG,Resonance Energy,Concerto Energy,Off-Tune,Specia
 5,Plunging Attack DMG,ATK,Basic Attack,114.52,1.8,4.68,0.576,81.0,0.0,0.0,0.0,0.0,
 6,Dodge Counter DMG,ATK,Basic Attack,238.58,3.0,7.8,0.96,0.0,0.0,0.0,0.0,0.0,
 7,Resonance Skill - Reverie Blend DMG,ATK,Resonance Skill,159.05,0.0,8.0,0.7736,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 8
-8,Dreambind Continuous DMG,ATK,Resonance Liberation,19.89,0.0,20.7,0.02,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 20
-9,Intro Skill - First Bloom DMG,ATK,Intro Skill,217.44,3.44,0.0,1.0936,0.0,0.0,0.0,0.0,0.0,
-10,Intro Skill - Eternal Bloom DMG,HP,Intro Skill,36.1,3.42,0.0,8.2936,0.0,0.0,0.0,0.0,0.0,
-11,Blooming Dream DMG,,Intro Skill,0,0,10.0,0,0,0,0,0,0,Extra Concerto: 10
-12,Heavy Attack - Woven Fairytale DMG,ATK,Heavy Attack,497.2,9.33,0.0,2.0727,0.0,0.0,0.0,0.0,0.0,
-13,Heavy Attack - Woven Phantasm DMG,ATK,Heavy Attack,497.03,13.8,0.0,3.0659,0.0,0.0,0.0,0.0,0.0,
-14,Heavy Attack - Fairytale's Finale DMG,HP,Heavy Attack,35.79,30.0,10.0,0.4,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
-15,Heavy Attack - Phantasm's End DMG,HP,Heavy Attack,35.79,20.0,10.0,0.4,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+8,Resonance Skill - Nightmare Blend DMG,ATK,Resonance Skill,159.05,0.0,8.0,0.7736,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 8
+9,Dreambind Continuous DMG,ATK,Resonance Liberation,19.89,0.0,20.7,0.02,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 20
+10,Intro Skill - First Bloom DMG,ATK,Intro Skill,217.44,3.44,0.0,1.0936,0.0,0.0,0.0,0.0,0.0,
+11,Intro Skill - Eternal Bloom DMG,HP,Intro Skill,36.1,3.42,0.0,8.2936,0.0,0.0,0.0,0.0,0.0,
+12,Blooming Dream DMG,,Intro Skill,0,0,10.0,0,0,0,0,0,0,Extra Concerto: 10
+13,Heavy Attack - Woven Fairytale DMG,ATK,Heavy Attack,497.2,9.33,0.0,2.0727,0.0,0.0,0.0,0.0,0.0,
+14,Heavy Attack - Woven Phantasm DMG,ATK,Heavy Attack,497.03,13.8,0.0,3.0659,0.0,0.0,0.0,0.0,0.0,
+15,Heavy Attack - Fairytale's Finale DMG,HP,Heavy Attack,35.79,30.0,10.0,0.4,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+16,Heavy Attack - Phantasm's End DMG,HP,Heavy Attack,35.79,20.0,10.0,0.4,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10

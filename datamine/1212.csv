@@ -12,9 +12,10 @@ ID,Skill Name,Property,Type,DMG,Resonance Energy,Concerto Energy,Off-Tune,Specia
 11,Dodge Counter - Light Watch DMG,ATK,Heavy Attack,248.57,4.19,8.36,1.3337,0.0,0.0,0.0,0.0,0.0,
 12,Encroaching Yin DMG,ATK,Resonance Skill,164.04,1.75,3.5,0.56,0.0,0.0,0.0,0.0,0.0,
 13,Netherworld Traverse DMG,ATK,Heavy Attack,258.47,3.35,5.0,1.0667,0.0,0.0,0.0,0.0,0.0,
-14,Afterlife's Guide DMG,ATK,Heavy Attack,263.48,3.43,5.0,1.0936,0.0,0.0,0.0,0.0,0.0,
-15,Burial of Thousand Souls DMG,ATK,Heavy Attack,745.2,0.0,20.0,16.8,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 20
-16,Chimei Wangliang DMG,ATK,Heavy Attack,83.51,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
-17,Question the Tombs DMG,ATK,Intro Skill,198.81,10.0,10.0,0.8,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
-18,Heavy Attack - Soul Raid DMG,ATK,Heavy Attack,234.29,8.53,13.0,1.014,0.0,0.0,0.0,0.0,0.0,
-19,Heavy Attack - Stardome Meander DMG,ATK,Heavy Attack,240.38,8.5,13.0,1.04,0.0,0.0,0.0,0.0,0.0,
+14,Scorching Yang DMG,ATK,Resonance Skill,164.04,1.75,3.5,0.56,0.0,0.0,0.0,0.0,0.0,
+15,Afterlife's Guide DMG,ATK,Heavy Attack,263.48,3.43,5.0,1.0936,0.0,0.0,0.0,0.0,0.0,
+16,Burial of Thousand Souls DMG,ATK,Heavy Attack,745.2,0.0,20.0,16.8,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 20
+17,Chimei Wangliang DMG,ATK,Heavy Attack,83.51,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+18,Question the Tombs DMG,ATK,Intro Skill,198.81,10.0,10.0,0.8,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+19,Heavy Attack - Soul Raid DMG,ATK,Heavy Attack,234.29,8.53,13.0,1.014,0.0,0.0,0.0,0.0,0.0,
+20,Heavy Attack - Stardome Meander DMG,ATK,Heavy Attack,240.38,8.5,13.0,1.04,0.0,0.0,0.0,0.0,0.0,

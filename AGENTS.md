@@ -37,7 +37,7 @@ Each `Skills[]` entry has `SkillAttributes` (the aggregated lines on the site) a
 
 Only three kinds of attribute are read. Whitespace inside a name is collapsed first, so `Concerto  Regen` is `Concerto Regen`. Anything else is ignored with no warning and no row. That includes healing, `HP recovery`, shields, cooldowns, and names such as `Heavy Attack DMG Reduction` that do not end in `DMG` or `Damage`.
 
-- A name that ends with `DMG` or `Damage` is a damage line. `Chi Counter Damage` is the same kind of line as `Chi Counter DMG`. Parse it as `+`-separated terms of `rate%` or `rate%*N` (example: `15.15%*2+68.14%+53.00%`). For each term, take the first still-unused hit in that skill’s `DamageList` whose level-10 rate is within `0.02` of the term’s base rate. `0.02` is the limit; a wider gap does not match. Matching is by rate, not by list order. An attribute named exactly `Skill DMG` or `Skill Damage` is the skill titled on that page: the CSV name is `{SkillName} DMG` (`Arboreal Flourish`, `Resonating Slashes`). Every other damage name is written as it appears (`Chi Counter Damage` stays `Chi Counter Damage`).
+- A name that ends with `DMG` or `Damage` is a damage line. `Chi Counter Damage` is the same kind of line as `Chi Counter DMG`. Parse it as `+`-separated terms of `rate%` or `rate%*N` (example: `15.15%*2+68.14%+53.00%`). For each term, take the first still-unused hit in that skill’s `DamageList` whose level-10 rate is within `0.02` of the term’s base rate. `0.02` is the limit; a wider gap does not match. Matching is by rate, not by list order. The DMG column stays the printed expression. Energy and the other hit fields come from the hit that was matched. An attribute named exactly `Skill DMG` or `Skill Damage` is the skill titled on that page: the CSV name is `{SkillName} DMG` (`Arboreal Flourish`, `Resonating Slashes`). Every other damage name is written as it appears (`Chi Counter Damage` stays `Chi Counter Damage`).
 - A name that ends with `Concerto Regen` is cast concerto, described below.
 - `Resonance Cost`, or a name ending in ` Resonance Cost`, on Resonance Liberation is the Liberation cost, described below.
 
@@ -45,13 +45,22 @@ Resonance Cost is the Liberation cost. On the Resonance Liberation skill, read t
 
 Cast Concerto Regen and on-hit Concerto Energy are separate gains, and they add up. Concerto Regen on the skill page is concerto granted for casting. `DamageList` `ElementPower` is concerto granted only when that hit lands. The `Concerto Energy` column is the on-hit sum plus the cast amount attached to that row. `Comments` still records the cast portion as `Extra Concerto: X`, with `X` taken from the level-10 value (`20`, not `20.0`). The on-hit portion is the column minus that number. Rows with only on-hit concerto have an empty comment.
 
-Match the cast amount inside the same skill. Only the damage row with that exact name gets it.
+Match the cast amount inside the same skill.
 
-- An attribute ending in ` Concerto Regen` names the skill. `{Name} Concerto Regen` goes on the row named exactly `{Name} DMG` or `{Name} Damage`. A slash names two skills: `Reverie Blend/Nightmare Blend Concerto Regen` goes on `Reverie Blend DMG` and `Nightmare Blend DMG`, reusing the text before the last ` - ` for the second name.
-- An attribute that is only `Concerto Regen`, or exactly `Skill Concerto Regen`, is the base skill. That is the `Skill DMG` line, written as `{SkillName} DMG`. A later line on the same page, such as Blight Rain or Coordinated Attack DMG, does not get it. If the page has no `Skill DMG` line, the damage row whose name contains the skill title gets it (`Umbral Canopy: Miasma Lock`). If the title is not in any damage name and the skill has exactly one damage line, that line gets it. If the base skill has no damage line at all, write `{SkillName} DMG` with DMG `0` and Concerto Energy equal to that regen (`Emerald Storm - Prelude`, `Calming Air`). The row’s Type is the skill type, and Property is empty.
-- A named Concerto Regen line that matches no damage line is a warning, and no row is created for it. Misnames such as `"Lion's Spirit"` and `Minor Zhoutian` against `Minor Zhoutian Shock` are left for a hand-added row. A skipped damage row still prints its `Extra Concerto: X` on that warning, so a hand-added row can be labeled.
+- An attribute ending in ` Concerto Regen` names the skill. Before comparing, strip a trailing ` -` or the word ` Extra`, ignore hyphens and spaces, and allow one trailing `s`. `{Name} Concerto Regen` then goes on `{Name} DMG` or `{Name} Damage` (`Thermobaric Bullet` / `Thermobaric Bullets`, `Multi-Threading` / `Multithreading`, `True Sight: Capture -`, `Moonbow - Basic Attack 1 Extra` on `Enhanced Moonbow - Basic Attack 1`). A slash names two skills: `Reverie Blend/Nightmare Blend Concerto Regen` goes on `Reverie Blend DMG` and `Nightmare Blend DMG`, reusing the text before the last ` - ` for the second name.
+- If that is still not exact, a base of at least 8 letters or digits that is a unique prefix or a unique suffix of one damage row attaches there (`Minor Zhoutian` on `Minor Zhoutian Shock Damage`). A base that prefixes several damage rows is not copied onto every stage. Write one `{base} DMG` row at that concerto line’s position with DMG `0` and Concerto Energy equal to the cast amount.
+- An attribute that is only `Concerto Regen`, exactly `Skill Concerto Regen`, exactly `Resonance Skill Concerto Regen`, or exactly `{SkillName} Concerto Regen`, is the base skill. That is the `Skill DMG` line, written as `{SkillName} DMG`. A later line on the same page, such as Blight Rain or Coordinated Attack DMG, does not get it. If the page has no `Skill DMG` line, the one damage row whose name contains the skill title gets it (`Umbral Canopy: Miasma Lock`). If the title is not in any damage name and the skill has exactly one damage line, that line gets it. If the base skill has no damage line, or the title is in more than one damage row, write one `{SkillName} DMG` row with DMG `0` and Concerto Energy equal to that regen (`Emerald Storm - Prelude`, `Calming Air`). The row’s Type is the skill type, and Property is empty.
+- If one concerto on the page still matches nothing and exactly one damage row has no cast concerto but already generates Resonance Energy or on-hit concerto, pair them (`DAKA DAKA!` on `Boom Boom Damage`). A zero-energy tick is not paired (`Formshift` stays off `Soaring Pillar`). Anything still unmatched is a warning, and no row is created for it. A skipped damage row still prints its `Extra Concerto: X` on that warning, so a hand-added row can be labeled.
 
 The multiplier counts for every summed field, because the DamageList row is one hit. Hsin’s Answering Form Stage 2 is `15.15%*2+68.14%+53.00%` → DMG `151.44` and Resonance Energy `0.28*2+1.23+0.96 = 2.75`.
+
+When an unused hit within `0.02` is not enough, try these in order, then still skip the row if none fit. The log says which one was used.
+
+- Repeated terms of one rate, with only one hit of that rate, stack their multipliers on that hit (`32.99%*2` twice on a single 32.99 hit).
+- One term whose rate is N equal unused hits consumes those hits once each. Taoqi’s Stage 3 `111.34%` is two `55.67%` hits, so Resonance Energy is the two hits added, not one hit times 2.
+- A whole expression can use unused hits that sit at one shared multiple of the printed rates. The multiple has to be 1.3×, 1.5×, 1.7×, 1.8×, or 2×. A one-term line uses a multiple only when the base-rate hit exists and exactly one unused hit is one of those multiples.
+- If every needed rate on this skill is already used, reuse those hits so a second line with the same rates still gets a row (Nightmare Blend after Reverie Blend).
+- If this skill’s hit list has none of the rates, take the first exact unused hit of each rate from another skill on the same character, unless that other skill already has a damage line at those rates. Taoqi’s Strategic Parry `78.7%` lives on the Forte hit list. Lynae’s Discorded Tune is not copied off Chromaticity Modeling, which already has that hit.
 
 | CSV column | Source |
 |---|---|
@@ -66,9 +75,9 @@ The multiplier counts for every summed field, because the DamageList row is one 
 | `SpecialEnergy1` … `SpecialEnergy5` | Same, from `SpecialEnergy1` … `SpecialEnergy5` |
 | `Comments` | `Extra Concerto: X` for the cast portion included in `Concerto Energy`, otherwise empty |
 
-Row order follows the API `Skills` array, then attributes inside each skill. That matches the site: Normal Attack, Resonance Skill, Resonance Liberation, Intro Skill, Forte Circuit.
+Row order follows the API `Skills` array: Normal Attack, Resonance Skill, Resonance Liberation, Intro Skill, Forte Circuit. Inside a skill, attributes are sorted by `attributeId`, which is the order on the site. The raw attribute array is not, so Chixia’s Stage 1 and Stage 2 come before Stage 3 and Stage 4.
 
-When a term cannot be parsed, no unused hit matches, or filling the row raises any error, log the skill name, the expression, and the problem, skip that row, and continue with the next expression. One bad line does not stop the character. The user adds skipped rows by hand.
+When a term cannot be parsed, none of the hit fallbacks match, or filling the row raises any error, log the skill name, the expression, and the problem, skip that row, and continue with the next expression. One bad line does not stop the character. The user adds skipped rows by hand.
 
 A second argument overrides the output path. Default is `datamine/<id>.csv`, and the folder is created if needed.
 
@@ -103,9 +112,11 @@ The calculator reads only `ID` and `Resonance Energy`. DMG, Concerto, Off-Tune, 
 
 Rotations store CSV `ID`s. Regenerating a CSV can drop hand-added rows and renumber everything after a skipped skill, which silently changes saved rotations.
 
-Suoming’s `Basic Attack - Umbral Canopy: Engraved Heart DMG` (`1551.41%`) does not match a DamageList row, because the site collapsed a long expression into one number. `datamine/1312.csv` already contains that line as ID 23 (`20.53` Resonance Energy) and a Hold variant as ID 24. Those rows are maintained by hand. The skill’s Concerto Regen is 40, so the hand-added Engraved Heart DMG row needs the comment `Extra Concerto: 40`, and its Concerto Energy includes that 40 on top of the on-hit concerto. The Hold name ends in `(Hold)`, so the mapper does not treat it as a damage line. The mapper prints the comment on the skip warning.
+Suoming’s `Basic Attack - Umbral Canopy: Engraved Heart DMG` (`1551.41%`) does not match a DamageList row, because the site collapsed a long expression into one number. The mapper skips it. A hand-added row uses Resonance Energy `20.53`. The skill’s Concerto Regen is 40, so that row’s comment is `Extra Concerto: 40` and its Concerto Energy includes that 40 on top of the on-hit concerto. The Hold name ends in `(Hold)`, so the mapper does not treat it as a damage line. The mapper prints the comment on the skip warning when the concerto is attached to that name.
 
-`datamine/1512.csv` has two rows with ID `7` (Reverie Blend and Nightmare Blend). Their numbers match, so a lookup is numerically safe today. A second duplicate with different numbers would not be.
+Denia’s `Banish - Breakdown Form Stage 2 DMG` is the `616.06%` Resonance Liberation hit: Resonance Energy `2.35`, Concerto Energy `14.7`, Off-Tune `0.7512`. The printed `112.01%` does not match a hit. That row is maintained by hand.
+
+Nightmare Blend uses the same expression as Reverie Blend, and that skill has only one hit at that rate. The mapper reuses the hit, so both rows are written with their own IDs and the same numbers.
 
 Ask before regenerating a CSV that already exists. After a regen, diff IDs against `team_rotation/` before trusting old rotations.
 

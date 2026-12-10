@@ -17,5 +17,6 @@ ID,Skill Name,Property,Type,DMG,Resonance Energy,Concerto Energy,Off-Tune,Specia
 16,Crescent Divinity DMG,ATK,Resonance Skill,503.8,3.19,8.0,1.0138,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 8
 17,Incarnation - Heavy Attack DMG,ATK,Basic Attack,159.06,2.0,2.0,0.64,0.0,0.0,0.0,0.0,0.0,
 18,Illuminous Epiphany: Solar Flare DMG,ATK,Resonance Skill,119.34,1.98,0.0,1.44,0.0,0.0,0.0,0.0,0.0,
-19,Incarnation - Dodge Counter DMG,ATK,Basic Attack,219.44,0.0,3.08,0.981,0.0,0.0,0.0,0.0,0.0,
-20,Illuminous Epiphany: Stella Glamor DMG,ATK,Resonance Skill,347.92,5.67,0.0,4.2002,0.0,0.0,0.0,0.0,0.0,
+19,Illuminous Epiphany DMG,,Forte Circuit,0,0,20.0,0,0,0,0,0,0,Extra Concerto: 20
+20,Incarnation - Dodge Counter DMG,ATK,Basic Attack,219.44,0.0,3.08,0.981,0.0,0.0,0.0,0.0,0.0,
+21,Illuminous Epiphany: Stella Glamor DMG,ATK,Resonance Skill,347.92,5.67,0.0,4.2002,0.0,0.0,0.0,0.0,0.0,

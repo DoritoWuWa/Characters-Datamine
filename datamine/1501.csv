@@ -3,11 +3,11 @@ ID,Skill Name,Property,Type,DMG,Resonance Energy,Concerto Energy,Off-Tune,Specia
 2,Stage 2 DMG,ATK,Basic Attack,76.05,1.0,4.0,0.36,5.0,0.0,0.0,0.0,0.0,
 3,Stage 3 DMG,ATK,Basic Attack,76.05,1.5,4.0,0.36,5.0,0.0,0.0,0.0,0.0,
 4,Stage 4 DMG,ATK,Basic Attack,130.13,2.0,6.0,0.616,7.0,0.0,0.0,0.0,0.0,
-5,Heavy Attack DMG,ATK,Heavy Attack,96.35,1.4,4.55,2.28,5.0,0.0,0.0,0.0,0.0,
-6,Heavy Attack - Resonance DMG,ATK,Heavy Attack,76.05,1.12,3.6,0.36,0.0,0.0,0.0,0.0,0.0,
-7,Heavy Attack - Aftertune DMG,ATK,Heavy Attack,126.75,1.87,6.0,0.6,45.0,0.0,0.0,0.0,0.0,
-8,Mid-air Attack DMG,ATK,Basic Attack,104.78,0.51,1.0,0.496,5.0,0.0,0.0,0.0,0.0,
-9,Dodge Counter DMG,ATK,Heavy Attack,195.34,2.62,3.6,0.36,0.0,0.0,0.0,0.0,0.0,
+5,Dodge Counter DMG,ATK,Heavy Attack,195.34,2.62,3.6,0.36,0.0,0.0,0.0,0.0,0.0,
+6,Heavy Attack DMG,ATK,Heavy Attack,96.35,1.4,4.55,2.28,5.0,0.0,0.0,0.0,0.0,
+7,Heavy Attack - Resonance DMG,ATK,Heavy Attack,76.05,1.12,3.6,0.36,0.0,0.0,0.0,0.0,0.0,
+8,Heavy Attack - Aftertune DMG,ATK,Heavy Attack,126.75,1.87,6.0,0.6,45.0,0.0,0.0,0.0,0.0,
+9,Mid-air Attack DMG,ATK,Basic Attack,104.78,0.51,1.0,0.496,5.0,0.0,0.0,0.0,0.0,
 10,Resonating Slashes DMG,ATK,Resonance Skill,236.19,10.0,10.0,0.48,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
 11,Echoing Orchestra DMG,ATK,Resonance Liberation,874.77,0.0,20.0,6.1441,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 20
 12,Waveshock DMG,ATK,Intro Skill,168.99,10.0,10.0,0.488,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
@@ -15,3 +15,4 @@ ID,Skill Name,Property,Type,DMG,Resonance Energy,Concerto Energy,Off-Tune,Specia
 14,Resonating Whirl DMG,ATK,Resonance Skill,39.77,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
 15,Resonating Echoes Stage 1 DMG,ATK,Resonance Skill,79.53,0.5,3.0,0.24,0.0,0.0,0.0,0.0,0.0,
 16,Resonating Echoes Stage 2 DMG,ATK,Resonance Skill,159.05,2.0,5.0,0.48,0.0,0.0,0.0,0.0,0.0,
+17,Resonating Echoes DMG,,Forte Circuit,0,0,8.0,0,0,0,0,0,0,Extra Concerto: 8

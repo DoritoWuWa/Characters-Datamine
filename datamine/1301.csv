@@ -9,10 +9,11 @@ ID,Skill Name,Property,Type,DMG,Resonance Energy,Concerto Energy,Off-Tune,Specia
 8,Extermination Order Stage 1 DMG,ATK,Resonance Skill,171.9,3.14,0.0,0.328,0.0,0.0,0.0,0.0,0.0,
 9,Extermination Order Stage 2 DMG,ATK,Resonance Skill,257.86,4.73,0.0,0.784,0.0,0.0,0.0,0.0,0.0,
 10,Extermination Order Stage 3 DMG,ATK,Resonance Skill,429.74,7.9,0.0,0.7464,0.0,0.0,0.0,0.0,0.0,
-11,Phantom Etching DMG,ATK,Resonance Liberation,596.43,0.0,20.0,16.8,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 20
-12,Heavy Attack DMG,ATK,Resonance Liberation,310.15,3.2,6.45,1.032,0.0,0.0,0.0,0.0,0.0,
-13,Dodge Counter DMG,ATK,Resonance Liberation,341.94,2.22,7.98,0.576,0.0,0.0,0.0,0.0,0.0,
-14,"""Necessary Means"" Damage",ATK,Intro Skill,397.62,10.0,0.0,0.608,0.0,0.0,0.0,0.0,0.0,
-15,Wanted Outlaw DMG,ATK,Intro Skill,198.84,10.0,10.0,1.1178,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
-16,"""Mercy"" Damage",ATK,Heavy Attack,391.1,0.0,6.0,1.576,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 6
-17,"""Death Messenger"" Damage",ATK,Resonance Liberation,977.69,0.0,10.0,1.576,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+11,Extermination Order DMG,,Resonance Skill,0,0,4.0,0,0,0,0,0,0,Extra Concerto: 4
+12,Phantom Etching DMG,ATK,Resonance Liberation,596.43,0.0,20.0,16.8,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 20
+13,Heavy Attack DMG,ATK,Resonance Liberation,310.15,3.2,6.45,1.032,0.0,0.0,0.0,0.0,0.0,
+14,Dodge Counter DMG,ATK,Resonance Liberation,341.94,2.22,7.98,0.576,0.0,0.0,0.0,0.0,0.0,
+15,"""Necessary Means"" Damage",ATK,Intro Skill,397.62,10.0,0.0,0.608,0.0,0.0,0.0,0.0,0.0,
+16,Wanted Outlaw DMG,ATK,Intro Skill,198.84,10.0,10.0,1.1178,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+17,"""Mercy"" Damage",ATK,Heavy Attack,391.1,0.0,6.0,1.576,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 6
+18,"""Death Messenger"" Damage",ATK,Resonance Liberation,977.69,0.0,10.0,1.576,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10

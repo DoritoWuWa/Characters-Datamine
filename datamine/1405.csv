@@ -15,7 +15,7 @@ ID,Skill Name,Property,Type,DMG,Resonance Energy,Concerto Energy,Off-Tune,Specia
 14,Essence of Tao DMG,ATK,Intro Skill,169.0,10.0,10.0,0.9601,40.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
 15,Pushing Punch Damage,ATK,Heavy Attack,248.52,8.0,10.0,0.528,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
 16,Zhoutian Progress Continuous Damage,ATK,Heavy Attack,24.86,0.3,0.0,0.2,0.0,0.0,0.0,0.0,0.0,
-17,Minor Zhoutian Shock Damage,ATK,Heavy Attack,139.17,2.0,0.0,0.392,0.0,0.0,0.0,0.0,0.0,
-18,Major Zhoutian: Inner Shock Damage,ATK,Heavy Attack,377.74,8.0,0.0,0.512,0.0,0.0,0.0,0.0,0.0,
-19,Major Zhoutian: Outer Shock Damage,ATK,Heavy Attack,516.91,15.61,0.0,0.736,0.0,0.0,0.0,0.0,0.0,
+17,Minor Zhoutian Shock Damage,ATK,Heavy Attack,139.17,2.0,5.0,0.392,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 5
+18,Major Zhoutian: Inner Shock Damage,ATK,Heavy Attack,377.74,8.0,18.0,0.512,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 18
+19,Major Zhoutian: Outer Shock Damage,ATK,Heavy Attack,516.91,15.61,23.0,0.736,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 23
 20,Yielding Pull Damage,ATK,Heavy Attack,218.7,3.0,7.0,0.72,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 7

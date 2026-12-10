@@ -10,6 +10,7 @@ ID,Skill Name,Property,Type,DMG,Resonance Energy,Concerto Energy,Off-Tune,Specia
 9,Standard Defense Protocol DMG,ATK,Resonance Skill,63.94,5.67,5.0,0.2144,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 5
 10,Pinpoint Strike DMG,ATK,Resonance Skill,182.99,2.93,5.0,0.6137,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 5
 11,Targeted Action DMG,ATK,Resonance Skill,287.29,5.79,20.0,1.156,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
-12,Rekindle DMG,ATK,Resonance Liberation,318.52,0.0,20.0,6.72,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 20
-13,The Last Stand DMG,ATK,Resonance Liberation,1274.08,0.0,10.0,10.08,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
-14,Immediate Execution DMG,ATK,Intro Skill,202.0,10.0,10.0,1.0164,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+12,Forcible Riposte DMG,ATK,Resonance Skill,287.29,5.79,20.0,1.156,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+13,Rekindle DMG,ATK,Resonance Liberation,318.52,0.0,20.0,6.72,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 20
+14,The Last Stand DMG,ATK,Resonance Liberation,1274.08,0.0,10.0,10.08,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+15,Immediate Execution DMG,ATK,Intro Skill,202.0,10.0,10.0,1.0164,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10

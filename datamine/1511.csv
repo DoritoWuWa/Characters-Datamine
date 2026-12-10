@@ -15,7 +15,7 @@ ID,Skill Name,Property,Type,DMG,Resonance Energy,Concerto Energy,Off-Tune,Specia
 14,Basic Attack - Thread Shredding Stage 4 DMG,ATK,Heavy Attack,125.3,1.8,7.2,0.72,3325.0,0.0,0.0,0.0,0.0,
 15,Heavy Attack - Single Threading DMG,ATK,Heavy Attack,116.95,1.7,6.75,0.672,3100.0,0.0,0.0,0.0,0.0,
 16,Heavy Attack - Dual Threading DMG,ATK,Heavy Attack,167.05,3.0,8.0,0.672,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 8
-17,Heavy Attack - Multithreading DMG,ATK,Heavy Attack,238.6,3.0,0.0,1.008,0.0,0.0,0.0,0.0,0.0,
+17,Heavy Attack - Multithreading DMG,ATK,Heavy Attack,238.6,3.0,8.0,1.008,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 8
 18,Resonance Skill - Payload Charge DMG,ATK,Resonance Skill,30.08,1.5,2.4,0.1512,360.0,0.0,0.0,0.0,0.0,
 19,Resonance Skill - Pulse Interference DMG,ATK,Resonance Skill,308.6,5.0,8.0,1.552,1200.0,0.0,0.0,0.0,0.0,Extra Concerto: 8
 20,Resonance Skill - Deadlock DMG,ATK,Heavy Attack,258.47,10.0,8.0,0.0,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 8

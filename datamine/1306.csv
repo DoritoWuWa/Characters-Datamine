@@ -13,10 +13,11 @@ ID,Skill Name,Property,Type,DMG,Resonance Energy,Concerto Energy,Off-Tune,Specia
 12,Dodge Counter - Heavy Attack: Steelclash DMG,ATK,Heavy Attack,139.17,1.77,3.51,0.5601,342.0,255.0,0.0,0.0,0.0,
 13,Dodge Counter - Thunderoar: Backstep DMG,ATK,Heavy Attack,53.68,0.5,1.0,0.16,0.0,50.0,0.0,0.0,0.0,
 14,Warrior's Blade DMG,ATK,Resonance Skill,656.1,9.0,10.0,0.4491,660.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
-15,Sublime is the Sun - Sunborne DMG,ATK,Heavy Attack,119.29,0.0,2.0,0.72,0.0,0.0,0.0,0.0,0.0,
-16,Sublime is the Sun - Everbright Protector DMG,ATK,Heavy Attack,1192.93,0.0,10.0,5.04,0.0,0.0,0.0,0.0,0.0,
-17,Stride of Goldenflare DMG,ATK,Intro Skill,198.82,10.0,10.0,0.96,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
-18,Resonance Skill - Undying Sunlight: Strike DMG,ATK,Resonance Skill,278.34,5.0,7.0,1.824,0.0,0.0,0.0,0.0,0.0,
-19,Resonance Skill - Undying Sunlight: Leap DMG,ATK,Resonance Skill,278.35,5.0,7.0,1.12,0.0,0.0,0.0,0.0,0.0,
-20,Resonance Skill - Undying Sunlight: Plunge DMG,ATK,Heavy Attack,865.83,11.0,7.0,2.4,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 7
-21,Mid-air Dodge Counter - Undying Sunlight: Strike DMG,ATK,Resonance Skill,278.34,5.0,7.0,1.824,0.0,0.0,0.0,0.0,0.0,
+15,Resonance Liberation - Sword of Eternal Oath DMG,ATK,Heavy Attack,1099.48,4.74,20.0,2.9342,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 20
+16,Sublime is the Sun - Sunborne DMG,ATK,Heavy Attack,119.29,0.0,2.0,0.72,0.0,0.0,0.0,0.0,0.0,
+17,Sublime is the Sun - Everbright Protector DMG,ATK,Heavy Attack,1192.93,0.0,10.0,5.04,0.0,0.0,0.0,0.0,0.0,
+18,Stride of Goldenflare DMG,ATK,Intro Skill,198.82,10.0,10.0,0.96,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+19,Resonance Skill - Undying Sunlight: Strike DMG,ATK,Resonance Skill,278.34,5.0,7.0,1.824,0.0,0.0,0.0,0.0,0.0,
+20,Resonance Skill - Undying Sunlight: Leap DMG,ATK,Resonance Skill,278.35,5.0,7.0,1.12,0.0,0.0,0.0,0.0,0.0,
+21,Resonance Skill - Undying Sunlight: Plunge DMG,ATK,Heavy Attack,865.83,11.0,7.0,2.4,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 7
+22,Mid-air Dodge Counter - Undying Sunlight: Strike DMG,ATK,Resonance Skill,278.34,5.0,7.0,1.824,0.0,0.0,0.0,0.0,0.0,

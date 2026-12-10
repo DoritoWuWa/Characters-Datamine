@@ -20,4 +20,4 @@ ID,Skill Name,Property,Type,DMG,Resonance Energy,Concerto Energy,Off-Tune,Specia
 19,Umbra: Thwackblade Damage,ATK,Heavy Attack,166.45,1.24,2.12,0.8704,0.0,0.0,0.0,0.0,0.0,
 20,Umbra: Plunging Attack DMG,ATK,Basic Attack,123.27,0.41,1.0,0.96,0.0,0.0,0.0,0.0,0.0,
 21,Umbra: Dodge Counter DMG,ATK,Basic Attack,316.71,2.36,1.98,0.464,0.0,0.0,0.0,0.0,0.0,
-22,Umbra: Lifetaker Damage,ATK,Resonance Skill,592.5,8.0,0.0,1.1664,0.0,0.0,0.0,0.0,0.0,
+22,Umbra: Lifetaker Damage,ATK,Resonance Skill,592.5,8.0,15.0,1.1664,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 15

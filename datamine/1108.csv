@@ -20,6 +20,6 @@ ID,Skill Name,Property,Type,DMG,Resonance Energy,Concerto Energy,Off-Tune,Specia
 19,Frostblight: Jade Cleave DMG,ATK,Resonance Skill,264.04,10.0,3.0,0.5312,0.0,0.0,0.0,0.0,0.0,
 20,Frostblight: Petalfall DMG,ATK,Resonance Skill,320.1,10.3,3.65,0.644,0.0,0.0,0.0,0.0,0.0,
 21,Foreclaiming: Inward Vision DMG,ATK,Resonance Liberation,397.62,0.0,20.0,8.4,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 20
-22,Foreclaiming: Blade Liberation Base DMG,ATK,Resonance Liberation,994.05,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+22,Foreclaiming: Blade Liberation Base DMG,ATK,Resonance Liberation,994.05,0.0,20.0,0.0,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 20
 23,Frostedge DMG,ATK,Resonance Liberation,156.15,10.0,10.0,0.8976,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
 24,Basic Attack - Iai DMG,ATK,Resonance Liberation,473.06,1.88,3.59,0.6347,0.0,0.0,0.0,0.0,0.0,

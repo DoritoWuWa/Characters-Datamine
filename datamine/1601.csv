@@ -1,13 +1,15 @@
 ID,Skill Name,Property,Type,DMG,Resonance Energy,Concerto Energy,Off-Tune,SpecialEnergy1,SpecialEnergy2,SpecialEnergy3,SpecialEnergy4,SpecialEnergy5,Comments
 1,Stage 1 DMG,ATK,Basic Attack,90.15,1.16,3.5,0.4534,0.0,0.0,0.0,0.0,0.0,
 2,Stage 2 DMG,ATK,Basic Attack,84.84,1.08,3.9,0.4267,0.0,0.0,0.0,0.0,0.0,
-3,Stage 4 DMG,ATK,Basic Attack,270.39,2.96,8.1,1.36,0.0,0.0,0.0,0.0,0.0,
-4,Heavy Attack DMG,ATK,Heavy Attack,220.37,4.66,3.46,0.9334,0.0,0.0,0.0,0.0,0.0,
-5,Mid-air Attack DMG,ATK,Basic Attack,123.27,0.51,1.0,0.496,0.0,0.0,0.0,0.0,0.0,
-6,Dodge Counter DMG,ATK,Basic Attack,248.52,4.97,6.93,0.6934,0.0,0.0,0.0,0.0,0.0,
-7,Fortified Defense DMG,DEF,Resonance Skill,134.92,10.0,15.0,0.64,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 15
-8,Unmovable DMG,DEF,Resonance Liberation,449.71,0.0,20.0,6.144,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 20
-9,Defense Formation DMG,ATK,Intro Skill,208.76,10.0,10.0,0.6667,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
-10,Timed Counters Stage 1 DMG,DEF,Basic Attack,86.2,3.46,5.0,0.344,0.0,0.0,0.0,0.0,0.0,
-11,Timed Counters Stage 2 DMG,DEF,Basic Attack,110.93,3.46,5.0,0.424,0.0,0.0,0.0,0.0,0.0,
-12,Timed Counters Stage 3 DMG,DEF,Basic Attack,145.41,3.46,5.0,0.936,0.0,0.0,0.0,0.0,0.0,
+3,Stage 3 DMG,ATK,Basic Attack,111.34,5.6,13.0,0.56,0.0,0.0,0.0,0.0,0.0,
+4,Stage 4 DMG,ATK,Basic Attack,270.39,2.96,8.1,1.36,0.0,0.0,0.0,0.0,0.0,
+5,Heavy Attack DMG,ATK,Heavy Attack,220.37,4.66,3.46,0.9334,0.0,0.0,0.0,0.0,0.0,
+6,Strategic Parry Damage,DEF,Basic Attack,78.7,3.46,5.0,0.264,0.0,0.0,0.0,0.0,0.0,
+7,Mid-air Attack DMG,ATK,Basic Attack,123.27,0.51,1.0,0.496,0.0,0.0,0.0,0.0,0.0,
+8,Dodge Counter DMG,ATK,Basic Attack,248.52,4.97,6.93,0.6934,0.0,0.0,0.0,0.0,0.0,
+9,Fortified Defense DMG,DEF,Resonance Skill,134.92,10.0,15.0,0.64,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 15
+10,Unmovable DMG,DEF,Resonance Liberation,449.71,0.0,20.0,6.144,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 20
+11,Defense Formation DMG,ATK,Intro Skill,208.76,10.0,10.0,0.6667,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+12,Timed Counters Stage 1 DMG,DEF,Basic Attack,86.2,3.46,5.0,0.344,0.0,0.0,0.0,0.0,0.0,
+13,Timed Counters Stage 2 DMG,DEF,Basic Attack,110.93,3.46,5.0,0.424,0.0,0.0,0.0,0.0,0.0,
+14,Timed Counters Stage 3 DMG,DEF,Basic Attack,145.41,3.46,5.0,0.936,0.0,0.0,0.0,0.0,0.0,

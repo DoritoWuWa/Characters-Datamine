@@ -13,10 +13,15 @@ ID,Skill Name,Property,Type,DMG,Resonance Energy,Concerto Energy,Off-Tune,Specia
 12,Heavy Attack - Breakdown Form DMG,ATK,Heavy Attack,137.06,2.88,5.75,0.9192,0.0,0.0,13.0,0.0,0.0,
 13,Mid-air Heavy Attack - Breakdown Form DMG,ATK,Heavy Attack,73.97,1.24,2.48,0.3968,-15.0,0.0,9.0,0.0,0.0,
 14,Dodge Counter - Breakdown Form DMG,ATK,Basic Attack,108.08,2.27,4.53,0.2448,0.0,0.0,10.0,0.0,0.0,
-15,Phantom Bubble - Stagecraft Form DMG,ATK,Resonance Skill,104.51,0.22,24.4,0.7008,0.0,0.0,0.0,0.0,0.0,
-16,Beckon - Breakdown Form DMG,ATK,Resonance Skill,103.7,2.21,4.36,0.6956,0.0,0.0,13.0,0.0,0.0,
-17,Banish - Breakdown Form Stage 1 DMG,ATK,Resonance Liberation,104.04,2.19,4.38,0.6978,0.0,0.0,0.0,0.0,0.0,
-18,Final Act - Stagecraft Form DMG,ATK,Resonance Liberation,397.62,0.0,20.0,4.8,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 20
-19,Final Act - Breakdown Form DMG,ATK,Resonance Liberation,795.24,30.0,20.0,5.2528,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 20
-20,It's Been A While! DMG,ATK,Intro Skill,104.62,10.0,10.0,0.7016,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
-21,Knock Knock DMG,ATK,Intro Skill,155.22,10.02,10.0,1.041,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+15,Mid-air Attack - Breakdown Form Stage 1 DMG,ATK,Resonance Liberation,36.51,0.77,1.53,0.2448,-18.0,0.0,6.0,0.0,0.0,
+16,Mid-air Attack - Breakdown Form Stage 2 DMG,ATK,Resonance Liberation,93.79,1.99,3.94,0.6292,-46.0,0.0,24.0,0.0,0.0,
+17,Mid-air Attack - Breakdown Form Stage 3 DMG,ATK,Resonance Liberation,62.39,1.31,2.62,0.4184,-30.0,0.0,12.0,0.0,0.0,
+18,Mid-air Attack - Breakdown Form Stage 4 DMG,ATK,Resonance Liberation,118.46,2.49,4.97,0.7945,-58.0,0.0,22.0,0.0,0.0,
+19,Phantom Bubble - Stagecraft Form DMG,ATK,Resonance Skill,104.51,0.22,24.4,0.7008,0.0,0.0,0.0,0.0,0.0,
+20,Beckon - Breakdown Form DMG,ATK,Resonance Skill,103.7,2.21,4.36,0.6956,0.0,0.0,13.0,0.0,0.0,
+21,Banish - Breakdown Form Stage 1 DMG,ATK,Resonance Liberation,104.04,2.19,4.38,0.6978,0.0,0.0,0.0,0.0,0.0,
+22,Banish - Breakdown Form Stage 2 DMG,ATK,Resonance Liberation,616.06,2.35,14.7,0.7512,0.0,0.0,0.0,0.0,0.0,
+23,Final Act - Stagecraft Form DMG,ATK,Resonance Liberation,397.62,0.0,20.0,4.8,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 20
+24,Final Act - Breakdown Form DMG,ATK,Resonance Liberation,795.24,30.0,20.0,5.2528,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 20
+25,It's Been A While! DMG,ATK,Intro Skill,104.62,10.0,10.0,0.7016,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+26,Knock Knock DMG,ATK,Intro Skill,155.22,10.02,10.0,1.041,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10

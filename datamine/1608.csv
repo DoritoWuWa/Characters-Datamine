@@ -13,7 +13,8 @@ ID,Skill Name,Property,Type,DMG,Resonance Energy,Concerto Energy,Off-Tune,Specia
 12,Enhanced Attack - Hecate: Winds DMG,ATK,Echo Skill,330.53,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
 13,Enhanced Attack - Hecate: Cadenza DMG,ATK,Echo Skill,347.93,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
 14,Curtain Call DMG,ATK,Resonance Liberation,465.22,2.93,5.85,0.936,0.0,0.0,0.0,0.0,0.0,
-15,Suite of Quietus DMG,ATK,Intro Skill,201.52,10.0,10.0,1.0137,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
-16,Suite of Immortality DMG,ATK,Resonance Skill,596.43,10.0,10.0,0.96,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
-17,Movement of Fate and Finality DMG,ATK,Resonance Skill,505.01,3.21,10.02,1.0161,0.0,0.0,0.0,0.0,0.0,
-18,Murmurs in a Haunting Dream DMG,ATK,Resonance Skill,464.07,2.95,10.0,0.9338,0.0,0.0,0.0,0.0,0.0,
+15,Waltz of Forsaken Depths DMG,,Resonance Liberation,0,0,20.0,0,0,0,0,0,0,Extra Concerto: 20
+16,Suite of Quietus DMG,ATK,Intro Skill,201.52,10.0,10.0,1.0137,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+17,Suite of Immortality DMG,ATK,Resonance Skill,596.43,10.0,10.0,0.96,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+18,Movement of Fate and Finality DMG,ATK,Resonance Skill,505.01,3.21,10.02,1.0161,0.0,0.0,0.0,0.0,0.0,
+19,Murmurs in a Haunting Dream DMG,ATK,Resonance Skill,464.07,2.95,10.0,0.9338,0.0,0.0,0.0,0.0,0.0,
