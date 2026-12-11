@@ -23,4 +23,7 @@ ID,Skill Name,Property,Type,DMG,Resonance Energy,Concerto Energy,Off-Tune,Specia
 22,Time to Show Some Colors! DMG,ATK,Intro Skill,224.8,13.4,22.0,1.064,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
 23,Basic Attack - Iridescent Splash DMG,ATK,Basic Attack,304.18,8.13,7.65,0.68,0.0,0.0,0.0,0.0,0.0,
 24,Basic Attack - Visual Impact DMG,ATK,Basic Attack,1216.72,14.05,14.58,6.096,0.0,0.0,0.0,0.0,0.0,
-25,Tune Rupture Response - Spectral Analysis DMG,ATK,Tune Rupture - Shifting,1880.75,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+25,Basic Attack - Polychrome Leap 1,ATK,Basic Attack,101.4,2.25,5.4,0.48,0.0,0.0,0.0,0.0,0.0,
+26,Basic Attack - Polychrome Leap 2,ATK,Basic Attack,101.4,2.28,5.4,0.48,0.0,0.0,0.0,0.0,0.0,
+27,Basic Attack - Polychrome Leap 3,ATK,Basic Attack,104.8,2.4,5.6,0.496,0.0,0.0,0.0,0.0,0.0,
+28,Tune Rupture Response - Spectral Analysis DMG,ATK,Tune Rupture - Shifting,1880.75,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
