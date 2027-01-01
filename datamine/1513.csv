@@ -1,0 +1,19 @@
+ID,Skill Name,Property,Type,DMG,Resonance Energy,Concerto Energy,Off-Tune,SpecialEnergy1,SpecialEnergy2,SpecialEnergy3,SpecialEnergy4,SpecialEnergy5,Comments
+1,Basic Attack - Rod Technique Stage 1 DMG,ATK,Basic Attack,78.23,1.43,4.51,0.4496,0.0,0.0,0.0,0.0,0.0,
+2,Basic Attack - Rod Technique Stage 2 DMG,ATK,Basic Attack,110.52,2.0,6.36,0.6356,0.0,0.0,0.0,0.0,0.0,
+3,Basic Attack - Rod Technique Stage 3 DMG,ATK,Basic Attack,135.84,2.46,7.83,0.7808,0.0,0.0,0.0,0.0,0.0,
+4,Quick Draw - Flash DMG,ATK,Heavy Attack,122.47,2.2,7.04,0.704,0.0,0.0,0.0,0.0,0.0,
+5,Quick Draw - Perfect DMG,ATK,Heavy Attack,612.39,5.5,17.64,1.76,0.0,0.0,0.0,0.0,0.0,
+6,Quick Draw - Overcharge DMG,ATK,Heavy Attack,306.22,5.5,17.64,1.76,0.0,0.0,0.0,0.0,0.0,
+7,Mid-air Attack - Rod Technique DMG,ATK,Basic Attack,88.88,1.6,5.11,0.5109,0.0,0.0,0.0,0.0,0.0,
+8,Dodge Counter - Rod Technique DMG,ATK,Basic Attack,194.04,3.52,11.16,1.1156,0.0,0.0,0.0,0.0,0.0,
+9,Resonance Skill - Rod Technique DMG,ATK,Resonance Skill,249.49,20.52,28.89,1.434,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
+10,Reel in the Big One DMG,HP,Resonance Liberation,43.51,0.0,20.0,7.2,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 20
+11,High Noon DMG,ATK,Intro Skill,103.68,10.0,17.96,0.596,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 12
+12,Basic Attack - Wave Chaser Stage 1 DMG,HP,Basic Attack,6.48,1.89,5.98,0.5944,0.0,0.0,0.0,0.0,0.0,
+13,Basic Attack - Wave Chaser Stage 2 DMG,HP,Basic Attack,8.5,2.45,7.8,0.7785,0.0,0.0,0.0,0.0,0.0,
+14,Basic Attack - Wave Chaser Stage 3 DMG,HP,Basic Attack,15.27,4.39,14.06,1.4018,0.0,0.0,0.0,0.0,0.0,
+15,Moby Jr. Coordinated Attack DMG,ATK,Outro Skill,19.89,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+16,Basic Attack - Moby Jr.'s Shock DMG,ATK,Basic Attack,69.6,1.25,4.0,0.4,0.0,0.0,0.0,0.0,0.0,
+17,Tune Rupture Response - Chambered Round DMG,ATK,Tune Rupture - Shifting,298.22,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+18,Tune Concord Response - Chambered Round DMG,ATK,,29.83,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,

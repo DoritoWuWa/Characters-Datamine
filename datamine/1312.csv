@@ -21,3 +21,5 @@ ID,Skill Name,Property,Type,DMG,Resonance Energy,Concerto Energy,Off-Tune,Specia
 20,Intro Skill - Unfurled Canopy: Whirling Thunder (Unison) DMG,ATK,Basic Attack,525.73,10.0,10.0,1.7629,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 10
 21,Resonance Skill - Furled Canopy: Sealed Delusion DMG,ATK,Basic Attack,251.12,8.7,7.26,1.4438,0.0,0.0,0.0,0.0,0.0,
 22,Resonance Skill - Unfurled Canopy: Unforsaken Mind DMG,ATK,Basic Attack,152.67,0.0,0.0,0.8776,0.0,0.0,0.0,0.0,0.0,
+23,Basic Attack - Umbral Canopy: Engraved Heart DMG,ATK,Basic Attack,1551.41,16.39,40,2.08,0.0,0.0,0.0,0.0,0.0,Extra Concerto: 40
+24,Basic Attack - Umbral Canopy: Engraved Heart DMG (Hold),ATK,Basic Attack,387.92,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
