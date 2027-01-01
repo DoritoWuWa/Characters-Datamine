@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """
-Wuthering Waves Energy Regen Calculator
-Calculates required Energy Regen for a 3-character team based on rotations.
+Wuthering Waves Rotation Calculator
+Calculates required Energy Regen and Off-Tune buildup for a 3-character team
+based on rotations.
 """
 
 import json
@@ -32,25 +33,27 @@ def save_re_requirements(reqs: Dict[int, float]):
         json.dump({str(k): v for k, v in reqs.items()}, f, indent=2)
 
 
-def load_character_csv(char_id: int) -> Dict[int, float]:
-    """Return mapping of action ID -> Resonance Energy."""
+def load_character_csv(char_id: int) -> Dict[int, Dict[str, float]]:
+    """Return mapping of action ID -> Resonance Energy and Off-Tune."""
     csv_path = DATAMINE_DIR / f"{char_id}.csv"
     if not csv_path.exists():
         print(f"ERROR: CSV not found for character {char_id}: {csv_path}", file=sys.stderr)
         sys.exit(1)
-    
-    action_re = {}
+
+    actions = {}
     with open(csv_path, "r", encoding="utf-8") as f:
         reader = csv.DictReader(f)
         for row in reader:
             try:
                 aid = int(row["ID"])
-                re = float(row["Resonance Energy"])
-                action_re[aid] = re
+                actions[aid] = {
+                    "re": float(row["Resonance Energy"]),
+                    "off_tune": float(row["Off-Tune"]),
+                }
             except (KeyError, ValueError) as e:
                 print(f"ERROR: Bad row in {csv_path}: {e}", file=sys.stderr)
                 sys.exit(1)
-    return action_re
+    return actions
 
 
 def parse_rotation(s: str) -> List[int]:
@@ -74,35 +77,44 @@ def calculate_team(characters: List[Dict]):
     """
     characters: list of {"id": int, "rotation": List[int], "re_requirement": float, "echo_re": float}
     """
-    # Load action RE for each
+    # Load action RE and Off-Tune for each
     action_maps = {}
     for char in characters:
         cid = char["id"]
         action_maps[cid] = load_character_csv(cid)
-    
+
     # Validate rotations and compute sum_self for each (including Echo Skill)
-    # Also keep the per-action RE list for breakdown display
+    # Also keep the per-action RE and Off-Tune lists for breakdown display
     sum_self = {}
     action_breakdown = {}  # cid -> list of RE values in order
+    off_tune_sum = {}
+    off_tune_breakdown = {}  # cid -> list of Off-Tune values in order
     for char in characters:
         cid = char["id"]
         re_list = []
+        off_tune_list = []
         total = 0.0
+        off_tune_total = 0.0
         for aid in char["rotation"]:
             if aid not in action_maps[cid]:
                 print(f"ERROR: Action ID {aid} not found in character {cid}'s CSV.", file=sys.stderr)
                 sys.exit(1)
-            re_val = action_maps[cid][aid]
+            re_val = action_maps[cid][aid]["re"]
+            off_tune_val = action_maps[cid][aid]["off_tune"]
             re_list.append(re_val)
+            off_tune_list.append(off_tune_val)
             total += re_val
-        # Add Echo Skill RE (0 if not used)
+            off_tune_total += off_tune_val
+        # Add Echo Skill RE (0 if not used). Echo has no Off-Tune value.
         echo_re = char.get("echo_re", 0.0)
         if echo_re:
             re_list.append(echo_re)
             total += echo_re
         sum_self[cid] = total
         action_breakdown[cid] = re_list
-    
+        off_tune_sum[cid] = off_tune_total
+        off_tune_breakdown[cid] = off_tune_list
+
     # Now compute for each character
     print("\n=== Energy Regen Requirements ===")
     # First, show the total RE each character generates (including Echo) with breakdown
@@ -120,12 +132,12 @@ def calculate_team(characters: List[Dict]):
     for char in characters:
         cid = char["id"]
         req = char["re_requirement"]
-        
+
         if req == 0:
             print(f"{cid}: 100.00% (special character, no RE requirement)")
             print()
             continue
-        
+
         # sum of teammates' actions
         teammates_sum = 0.0
         teammate_ids = []
@@ -133,15 +145,15 @@ def calculate_team(characters: List[Dict]):
             if other["id"] != cid:
                 teammates_sum += sum_self[other["id"]]
                 teammate_ids.append(str(other["id"]))
-        
+
         base = sum_self[cid] + 0.5 * teammates_sum
         if base <= 0:
             print(f"ERROR: Character {cid} has zero base RE generation. Cannot calculate.", file=sys.stderr)
             sys.exit(1)
-        
+
         er = req / base
         er_pct = ceil_to_2_decimals(er * 100)
-        
+
         # Detailed formula print
         print(f"{cid}:")
         print(f"  Self RE: {sum_self[cid]:.2f}")
@@ -150,11 +162,27 @@ def calculate_team(characters: List[Dict]):
         print(f"  ER = {req} / {base:.2f} = {er*100:.4f}% → {er_pct:.2f}% (rounded up)")
         print()
 
+    print("=== Off-Tune Buildup ===")
+    print("Off-Tune generated by each character's actions:")
+    team_off_tune = 0.0
+    team_parts = []
+    for char in characters:
+        cid = char["id"]
+        off_tune_list = off_tune_breakdown[cid]
+        if off_tune_list:
+            parts = " + ".join(f"{v:.4f}" for v in off_tune_list)
+            print(f"  {cid}: {parts} = {off_tune_sum[cid]:.4f} Off-Tune")
+        else:
+            print(f"  {cid}: 0.0000 Off-Tune")
+        team_off_tune += off_tune_sum[cid]
+        team_parts.append(f"{off_tune_sum[cid]:.4f}")
+    print(f"Team: {' + '.join(team_parts)} = {team_off_tune:.4f} Off-Tune")
+
 
 def interactive_mode(re_reqs: Dict[int, float]):
     print("=== Interactive Team Setup ===")
     characters = []
-    
+
     for i in range(1, 4):
         print(f"\n--- Character {i} ---")
         while True:
@@ -163,7 +191,7 @@ def interactive_mode(re_reqs: Dict[int, float]):
                 break
             except ValueError:
                 print("Please enter a valid integer ID.")
-        
+
         # Ensure CSV exists early
         load_character_csv(cid)
 
@@ -183,7 +211,7 @@ def interactive_mode(re_reqs: Dict[int, float]):
 
         rot_str = input("Rotation (action IDs, space or comma separated): ").strip()
         rotation = parse_rotation(rot_str)
-        
+
         # Echo Skill RE
         echo_str = input("Echo Skill RE generated (leave empty or 0 for none): ").strip()
         if not echo_str or echo_str == "0":
@@ -194,14 +222,14 @@ def interactive_mode(re_reqs: Dict[int, float]):
             except ValueError:
                 print("Invalid number, treating as 0.")
                 echo_re = 0.0
-        
+
         characters.append({
             "id": cid,
             "rotation": rotation,
             "re_requirement": req,
             "echo_re": echo_re
         })
-    
+
     # Save team config
     while True:
         filename = input("\nEnter filename to save this team config (e.g. myteam.json): ").strip()
@@ -210,12 +238,12 @@ def interactive_mode(re_reqs: Dict[int, float]):
                 filename += ".json"
             break
         print("Filename cannot be empty.")
-    
+
     config_path = TEAM_ROTATION_DIR / filename
     with open(config_path, "w", encoding="utf-8") as f:
         json.dump({"characters": characters}, f, indent=2)
     print(f"Saved team config to {config_path}")
-    
+
     calculate_team(characters)
 
 
@@ -228,15 +256,15 @@ def config_mode(filename: str, re_reqs: Dict[int, float]):
         if not config_path.exists():
             print(f"ERROR: Config file not found: {config_path}", file=sys.stderr)
             sys.exit(1)
-    
+
     with open(config_path, "r", encoding="utf-8") as f:
         data = json.load(f)
-    
+
     characters = data.get("characters", [])
     if len(characters) != 3:
         print("ERROR: Config must contain exactly 3 characters.", file=sys.stderr)
         sys.exit(1)
-    
+
     # Fill in RE requirements from store if missing, or error; default echo_re to 0
     for char in characters:
         cid = char["id"]
@@ -249,28 +277,28 @@ def config_mode(filename: str, re_reqs: Dict[int, float]):
         else:
             # Update store if provided
             re_reqs[cid] = char["re_requirement"]
-        
+
         # Ensure echo_re exists
         if "echo_re" not in char or char["echo_re"] is None:
             char["echo_re"] = 0.0
         else:
             char["echo_re"] = float(char["echo_re"])
-    
+
     save_re_requirements(re_reqs)
     calculate_team(characters)
 
 
 def main():
     re_reqs = load_re_requirements()
-    
+
     if len(sys.argv) == 1:
         interactive_mode(re_reqs)
     elif len(sys.argv) == 2:
         config_mode(sys.argv[1], re_reqs)
     else:
         print("Usage:", file=sys.stderr)
-        print("  python wuwa_er_calculator.py                  # interactive", file=sys.stderr)
-        print("  python wuwa_er_calculator.py <config.json>    # from team_rotation/", file=sys.stderr)
+        print("  python wuwa_rotation.py                  # interactive", file=sys.stderr)
+        print("  python wuwa_rotation.py <config.json>    # from team_rotation/", file=sys.stderr)
         sys.exit(1)
 
 
